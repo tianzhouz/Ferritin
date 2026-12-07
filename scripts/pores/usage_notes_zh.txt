@@ -1,0 +1,68 @@
+FTN-2 铁蛋白 24 聚体重建与固定轴孔径测量
+
+一、运行
+
+在 ferritin_pores.py 所在目录打开 PowerShell。需要 Python 3.10 或更新版本。
+
+  python -m pip install "numpy>=1.24" "matplotlib>=3.7"
+  curl.exe -fL https://files.rcsb.org/download/7URH.pdb -o 7URH.pdb
+  python .\ferritin_pores.py .\7URH.pdb --assembly 1 --out .\run_7URH
+
+  curl.exe -fL https://files.rcsb.org/download/8CU8.pdb -o 8CU8.pdb
+  python .\ferritin_pores.py .\8CU8.pdb --out .\run_8CU8
+
+脚本也接受本地 .pdb.gz。每次选择新的输出目录。可用 --outer 60 --inner 35 --step 0.25
+指定相对于笼心的外、内端点和最大采样间距（Å）。对其他笼壳应先根据壳层位置设定端点。
+输入需为带 REMARK 350 的原始 PDB。无组装矩阵的预测单体需先独立解决寡聚体建模问题。
+
+二、文件与坐标
+
+assembly24.pdb      单一模型的已对齐笼壳。保留所选组装中已建模的 ATOM 与 HETATM、
+                    备用构象、水和金属。链重命名，残基编号、插入码、占有率、B 因子保留。
+                    文件用于几何分析，可直接用 ChimeraX 或 PyMOL 打开。
+profiles.csv        每行对应一个孔口的一个采样位置，含非负半径、带符号净空和一个限制原子。
+bottlenecks.csv     每个孔口一行。含方向向量、连续轴段瓶颈、瓶颈位置、限制原子和体积。
+radius_profiles.png 三重轴与四重轴各一幅；线为同类孔口均值，阴影为逐位置最小至最大值。
+run.json            输入文件哈希、链与 BIOMT 对照、坐标变换、半径参数、采样设置和对称性拟合误差。
+
+在输出坐标中笼心为原点，(ux, uy, uz) 是从笼心指向孔口的单位向量。
+中心线上的点等于 center_distance_A 乘以该向量；depth_A 从外端起向内增加。
+默认取距笼心 60 至 35 Å，轴段长 25 Å。两端是比较用的统一截面，未自动识别表面。
+由原始组装坐标变到对齐坐标，使用行向量 (xyz - input_center_A) @ aligned_basis_rows.T。
+不同结构的等价孔口可能因对称而互换编号；跨结构比较可按孔型汇总。
+
+三、算法与解释
+
+1. 只读取第一个坐标模型。按 BIOMOLECULE、APPLY/AND CHAINS 和三个 BIOMT 行还原
+   x' = R x + t。7URH 取 6 条链 × 4 个变换；8CU8 取 24 条链 × 1 个恒等变换。
+2. 对 24 个亚基取残基编号及插入码一致的 Cα；以这些对应点的总质心估计笼心。
+   对同源亚基作刚体拟合，检查八面体群的角度计数、中心残差和轴向误差。所有链对的
+   约 90° 旋转共同拟合三条正交四重轴；约 120° 旋转独立验证四条体对角线。
+   每根轴单独取正负方向。至少需要 30 个编号可对应且结构同源的 Cα。
+   混合亚基、编号不一致或偏离八面体的结构需先验证序列对应和组装假设。
+3. 孔壁使用蛋白重原子，纳入 MODRES 标注的聚合物修饰残基，排除零占有率记录。
+   每个残基保留共享原子及平均占有率最高的一套备用构象，同分按构象字母排序。
+   游离金属、水与其他配体只保存在坐标文件中。固定元素半径（Å）为 C 1.70、N 1.55、
+   O 1.52、S 1.80、P 1.80、Se 1.90。无需安装 HOLE 或 CAVER。
+4. 净空 g(p) = min_i (|p - x_i| - R_i)，可用球半径 r = max(0, g)。
+   将各原子球心投影到有限轴段，求每个原子到轴段的最短距离，再取最小净空。
+   这一步给出连续轴段瓶颈；采样步长只控制曲线与数值积分。并列限制原子列出其中一个。
+   负净空表明该位置的轴线进入了所选孔壁原子的范德华球。at_window_edge 为 True 时
+   表示最小值落在截面边界，应检查端点。axis_volume_A3 按 πr² 沿轴作梯形积分，代表
+   这段固定轴上的圆截面体积估计，数值随端点而变。偏轴轨迹、侧链运动、水合和电势
+   都会影响离子输运；这些几何量本身只能描述所选静态模型。
+
+四、示例验证
+
+示例输出分别位于 7URH 和 8CU8 子目录。两例各含 14 个孔口、每孔 101 个采样点。
+将输出坐标逆变换回原始参考系后，与 RCSB 的 assembly 1 下载文件按模型、源链、
+残基、原子和备用构象逐条核对。7URH 对应全部 41,092 条原子记录，最大偏差
+0.00084 Å 以内；8CU8 对应全部 35,271 条，最大偏差 0.00081 Å 以内。
+还以直接三维距离复核了全部 28 个瓶颈位置及每十个网格点的净空。
+
+原始数据和格式说明
+https://www.rcsb.org/structure/7URH
+https://www.rcsb.org/structure/8CU8
+https://files.rcsb.org/download/7URH.pdb1.gz
+https://files.rcsb.org/download/8CU8.pdb1.gz
+https://www.wwpdb.org/documentation/file-format-content/format33/remarks2.html

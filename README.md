@@ -68,4 +68,3 @@ Structures from the RCSB Protein Data Bank; predicted models from the AlphaFold 
 - Ligand docking ("molecular cork") results: the scoring function was a hand-written toy electrostatic score with fixed charges, so the ranking only reflected ligand net charge.
 - A chimeric Clade I/Clade II heterodimer model and its contact statistics: the construction scripts are incomplete and the model mixes two species.
 - Molecular dynamics and DFT/Mossbauer predictions: never run.
-

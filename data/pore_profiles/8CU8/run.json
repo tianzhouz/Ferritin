@@ -1,0 +1,222 @@
+{
+  "input_name": "8CU8.pdb",
+  "input_decompressed_sha256": "67949244f51dfae755d2f6c01f630c04b54c8e55efde1cc03f84bbc0cb8a338c",
+  "assembly": "1",
+  "model": "first",
+  "inner_A": 35,
+  "outer_A": 60,
+  "grid_spacing_A": 0.25,
+  "element_radii_A": {
+    "C": 1.7,
+    "N": 1.55,
+    "O": 1.52,
+    "S": 1.8,
+    "P": 1.8,
+    "SE": 1.9
+  },
+  "input_center_A": [
+    134.48003571428572,
+    134.47992038690475,
+    134.48011160714285
+  ],
+  "aligned_basis_rows": [
+    [
+      1.0944896026136098e-05,
+      -0.999999999932404,
+      -3.924534236025806e-06
+    ],
+    [
+      4.664851169615763e-06,
+      3.924585292484295e-06,
+      -0.9999999999814189
+    ],
+    [
+      0.9999999999292244,
+      1.0944877718441697e-05,
+      4.664894123353776e-06
+    ]
+  ],
+  "symmetry": {
+    "common_CA": 168,
+    "max_CA_fit_rmsd_A": 0.015156829875294719,
+    "max_rotation_center_error_A": 0.009202070479839055,
+    "max_axis_error_deg": 0.0049948026972802245,
+    "rotation_counts_0_90_120_180": [
+      1,
+      6,
+      8,
+      9
+    ]
+  },
+  "geometry_atom_count": 32784,
+  "chain_map": [
+    {
+      "output": "A",
+      "source": "A",
+      "block": 1,
+      "operator": "1",
+      "atoms": 1470
+    },
+    {
+      "output": "B",
+      "source": "C",
+      "block": 1,
+      "operator": "1",
+      "atoms": 1470
+    },
+    {
+      "output": "C",
+      "source": "D",
+      "block": 1,
+      "operator": "1",
+      "atoms": 1470
+    },
+    {
+      "output": "D",
+      "source": "E",
+      "block": 1,
+      "operator": "1",
+      "atoms": 1470
+    },
+    {
+      "output": "E",
+      "source": "F",
+      "block": 1,
+      "operator": "1",
+      "atoms": 1469
+    },
+    {
+      "output": "F",
+      "source": "G",
+      "block": 1,
+      "operator": "1",
+      "atoms": 1470
+    },
+    {
+      "output": "G",
+      "source": "H",
+      "block": 1,
+      "operator": "1",
+      "atoms": 1471
+    },
+    {
+      "output": "H",
+      "source": "I",
+      "block": 1,
+      "operator": "1",
+      "atoms": 1469
+    },
+    {
+      "output": "I",
+      "source": "J",
+      "block": 1,
+      "operator": "1",
+      "atoms": 1471
+    },
+    {
+      "output": "J",
+      "source": "K",
+      "block": 1,
+      "operator": "1",
+      "atoms": 1469
+    },
+    {
+      "output": "K",
+      "source": "L",
+      "block": 1,
+      "operator": "1",
+      "atoms": 1471
+    },
+    {
+      "output": "L",
+      "source": "M",
+      "block": 1,
+      "operator": "1",
+      "atoms": 1470
+    },
+    {
+      "output": "M",
+      "source": "N",
+      "block": 1,
+      "operator": "1",
+      "atoms": 1468
+    },
+    {
+      "output": "N",
+      "source": "O",
+      "block": 1,
+      "operator": "1",
+      "atoms": 1470
+    },
+    {
+      "output": "O",
+      "source": "P",
+      "block": 1,
+      "operator": "1",
+      "atoms": 1470
+    },
+    {
+      "output": "P",
+      "source": "Q",
+      "block": 1,
+      "operator": "1",
+      "atoms": 1469
+    },
+    {
+      "output": "Q",
+      "source": "R",
+      "block": 1,
+      "operator": "1",
+      "atoms": 1470
+    },
+    {
+      "output": "R",
+      "source": "S",
+      "block": 1,
+      "operator": "1",
+      "atoms": 1470
+    },
+    {
+      "output": "S",
+      "source": "T",
+      "block": 1,
+      "operator": "1",
+      "atoms": 1470
+    },
+    {
+      "output": "T",
+      "source": "U",
+      "block": 1,
+      "operator": "1",
+      "atoms": 1469
+    },
+    {
+      "output": "U",
+      "source": "V",
+      "block": 1,
+      "operator": "1",
+      "atoms": 1469
+    },
+    {
+      "output": "V",
+      "source": "W",
+      "block": 1,
+      "operator": "1",
+      "atoms": 1468
+    },
+    {
+      "output": "W",
+      "source": "X",
+      "block": 1,
+      "operator": "1",
+      "atoms": 1469
+    },
+    {
+      "output": "X",
+      "source": "Y",
+      "block": 1,
+      "operator": "1",
+      "atoms": 1469
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+{"tag": "Mcirc_3fold_I_I_I", "n_atoms": 7971, "dE_int_kcal_reps": [-101.5], "dE_int_mean_kcal": -101.5, "wall_s": 429}
+{"tag": "Mcirc_3fold_II_II_II", "n_atoms": 8046, "dE_int_kcal_reps": [1237.8], "dE_int_mean_kcal": 1237.8, "wall_s": 2221}
+{"tag": "Mcirc_3fold_I_I_II", "n_atoms": 7996, "dE_int_kcal_reps": [-105.4], "dE_int_mean_kcal": -105.4, "wall_s": 2774}
+{"tag": "Mcirc_3fold_I_II_II", "n_atoms": 8021, "dE_int_kcal_reps": [-66.4], "dE_int_mean_kcal": -66.4, "wall_s": 2390}

@@ -1,0 +1,445 @@
+{
+ "Rmicr": {
+  "dimer_I_I": {
+   "dSASA_A2": 2519.1,
+   "heavy_atom_pairs_le4A": 108,
+   "residue_pairs_le4A": 36,
+   "interchain_N_O_pairs_le3.3A": 15,
+   "salt_bridges_le4A": 2,
+   "salt_bridges_le5.5A_list": {
+    "A:ASP87-B:ARG75": 3.67,
+    "A:ARG75-B:ASP87": 3.67
+   },
+   "severe_clashes_lt2.2A": 13,
+   "CC_overlaps_lt3.0A": 1,
+   "coulomb_eps4r_kcal": 74.3,
+   "charged_pairs_le6A_attractive": 4,
+   "charged_pairs_le6A_repulsive": 1,
+   "n_chains": 2
+  },
+  "dimer_II_II": {
+   "dSASA_A2": 2053.0,
+   "heavy_atom_pairs_le4A": 97,
+   "residue_pairs_le4A": 35,
+   "interchain_N_O_pairs_le3.3A": 4,
+   "salt_bridges_le4A": 0,
+   "salt_bridges_le5.5A_list": {},
+   "severe_clashes_lt2.2A": 0,
+   "CC_overlaps_lt3.0A": 0,
+   "coulomb_eps4r_kcal": 4.9,
+   "charged_pairs_le6A_attractive": 0,
+   "charged_pairs_le6A_repulsive": 2,
+   "n_chains": 2
+  },
+  "dimer_I_II": {
+   "dSASA_A2": 2242.2,
+   "heavy_atom_pairs_le4A": 88,
+   "residue_pairs_le4A": 30,
+   "interchain_N_O_pairs_le3.3A": 7,
+   "salt_bridges_le4A": 0,
+   "salt_bridges_le5.5A_list": {},
+   "severe_clashes_lt2.2A": 1,
+   "CC_overlaps_lt3.0A": 1,
+   "coulomb_eps4r_kcal": 3.0,
+   "charged_pairs_le6A_attractive": 1,
+   "charged_pairs_le6A_repulsive": 1,
+   "n_chains": 2
+  },
+  "3fold_I_I_I": {
+   "dSASA_A2": 3463.5,
+   "heavy_atom_pairs_le4A": 204,
+   "residue_pairs_le4A": 60,
+   "interchain_N_O_pairs_le3.3A": 12,
+   "salt_bridges_le4A": 0,
+   "salt_bridges_le5.5A_list": {},
+   "severe_clashes_lt2.2A": 3,
+   "CC_overlaps_lt3.0A": 6,
+   "coulomb_eps4r_kcal": 38.1,
+   "charged_pairs_le6A_attractive": 0,
+   "charged_pairs_le6A_repulsive": 6,
+   "n_chains": 3
+  },
+  "3fold_II_II_II": {
+   "dSASA_A2": 3963.1,
+   "heavy_atom_pairs_le4A": 345,
+   "residue_pairs_le4A": 63,
+   "interchain_N_O_pairs_le3.3A": 36,
+   "salt_bridges_le4A": 0,
+   "salt_bridges_le5.5A_list": {},
+   "severe_clashes_lt2.2A": 9,
+   "CC_overlaps_lt3.0A": 6,
+   "coulomb_eps4r_kcal": 8.6,
+   "charged_pairs_le6A_attractive": 0,
+   "charged_pairs_le6A_repulsive": 3,
+   "n_chains": 3
+  },
+  "3fold_I_I_II": {
+   "dSASA_A2": 3645.2,
+   "heavy_atom_pairs_le4A": 260,
+   "residue_pairs_le4A": 59,
+   "interchain_N_O_pairs_le3.3A": 20,
+   "salt_bridges_le4A": 0,
+   "salt_bridges_le5.5A_list": {},
+   "severe_clashes_lt2.2A": 8,
+   "CC_overlaps_lt3.0A": 10,
+   "coulomb_eps4r_kcal": -4.1,
+   "charged_pairs_le6A_attractive": 2,
+   "charged_pairs_le6A_repulsive": 2,
+   "n_chains": 3
+  },
+  "3fold_I_II_II": {
+   "dSASA_A2": 3828.9,
+   "heavy_atom_pairs_le4A": 307,
+   "residue_pairs_le4A": 60,
+   "interchain_N_O_pairs_le3.3A": 28,
+   "salt_bridges_le4A": 0,
+   "salt_bridges_le5.5A_list": {},
+   "severe_clashes_lt2.2A": 10,
+   "CC_overlaps_lt3.0A": 10,
+   "coulomb_eps4r_kcal": -13.9,
+   "charged_pairs_le6A_attractive": 2,
+   "charged_pairs_le6A_repulsive": 1,
+   "n_chains": 3
+  }
+ },
+ "Mcirc": {
+  "dimer_I_I": {
+   "dSASA_A2": 2554.6,
+   "heavy_atom_pairs_le4A": 186,
+   "residue_pairs_le4A": 48,
+   "interchain_N_O_pairs_le3.3A": 25,
+   "salt_bridges_le4A": 4,
+   "salt_bridges_le5.5A_list": {
+    "A:ARG52-B:ASP67": 3.34,
+    "A:ASP67-B:ARG52": 3.34,
+    "A:ASP87-B:ARG75": 3.81,
+    "A:ARG75-B:ASP87": 3.81
+   },
+   "severe_clashes_lt2.2A": 15,
+   "CC_overlaps_lt3.0A": 3,
+   "coulomb_eps4r_kcal": -0.7,
+   "charged_pairs_le6A_attractive": 4,
+   "charged_pairs_le6A_repulsive": 1,
+   "n_chains": 2
+  },
+  "dimer_II_II": {
+   "dSASA_A2": 1328.6,
+   "heavy_atom_pairs_le4A": 54,
+   "residue_pairs_le4A": 17,
+   "interchain_N_O_pairs_le3.3A": 4,
+   "salt_bridges_le4A": 0,
+   "salt_bridges_le5.5A_list": {},
+   "severe_clashes_lt2.2A": 2,
+   "CC_overlaps_lt3.0A": 0,
+   "coulomb_eps4r_kcal": 0.8,
+   "charged_pairs_le6A_attractive": 0,
+   "charged_pairs_le6A_repulsive": 0,
+   "n_chains": 2
+  },
+  "dimer_I_II": {
+   "dSASA_A2": 1841.3,
+   "heavy_atom_pairs_le4A": 108,
+   "residue_pairs_le4A": 26,
+   "interchain_N_O_pairs_le3.3A": 9,
+   "salt_bridges_le4A": 1,
+   "salt_bridges_le5.5A_list": {
+    "A:ARG52-B:ASP66": 2.87
+   },
+   "severe_clashes_lt2.2A": 7,
+   "CC_overlaps_lt3.0A": 3,
+   "coulomb_eps4r_kcal": -2.5,
+   "charged_pairs_le6A_attractive": 1,
+   "charged_pairs_le6A_repulsive": 0,
+   "n_chains": 2
+  },
+  "3fold_I_I_I": {
+   "dSASA_A2": 3455.9,
+   "heavy_atom_pairs_le4A": 183,
+   "residue_pairs_le4A": 54,
+   "interchain_N_O_pairs_le3.3A": 12,
+   "salt_bridges_le4A": 0,
+   "salt_bridges_le5.5A_list": {},
+   "severe_clashes_lt2.2A": 3,
+   "CC_overlaps_lt3.0A": 3,
+   "coulomb_eps4r_kcal": 37.3,
+   "charged_pairs_le6A_attractive": 0,
+   "charged_pairs_le6A_repulsive": 3,
+   "n_chains": 3
+  },
+  "3fold_II_II_II": {
+   "dSASA_A2": 3074.3,
+   "heavy_atom_pairs_le4A": 201,
+   "residue_pairs_le4A": 42,
+   "interchain_N_O_pairs_le3.3A": 27,
+   "salt_bridges_le4A": 0,
+   "salt_bridges_le5.5A_list": {},
+   "severe_clashes_lt2.2A": 27,
+   "CC_overlaps_lt3.0A": 3,
+   "coulomb_eps4r_kcal": 116.9,
+   "charged_pairs_le6A_attractive": 0,
+   "charged_pairs_le6A_repulsive": 12,
+   "n_chains": 3
+  },
+  "3fold_I_I_II": {
+   "dSASA_A2": 3388.2,
+   "heavy_atom_pairs_le4A": 169,
+   "residue_pairs_le4A": 49,
+   "interchain_N_O_pairs_le3.3A": 10,
+   "salt_bridges_le4A": 2,
+   "salt_bridges_le5.5A_list": {
+    "A:GLU129-C:ARG124": 3.79,
+    "B:GLU129-C:LYS128": 3.83
+   },
+   "severe_clashes_lt2.2A": 1,
+   "CC_overlaps_lt3.0A": 1,
+   "coulomb_eps4r_kcal": -14.9,
+   "charged_pairs_le6A_attractive": 4,
+   "charged_pairs_le6A_repulsive": 1,
+   "n_chains": 3
+  },
+  "3fold_I_II_II": {
+   "dSASA_A2": 3242.1,
+   "heavy_atom_pairs_le4A": 175,
+   "residue_pairs_le4A": 45,
+   "interchain_N_O_pairs_le3.3A": 15,
+   "salt_bridges_le4A": 2,
+   "salt_bridges_le5.5A_list": {
+    "A:GLU129-C:ARG124": 3.79,
+    "A:GLU129-B:LYS128": 3.83
+   },
+   "severe_clashes_lt2.2A": 9,
+   "CC_overlaps_lt3.0A": 1,
+   "coulomb_eps4r_kcal": 11.6,
+   "charged_pairs_le6A_attractive": 4,
+   "charged_pairs_le6A_repulsive": 4,
+   "n_chains": 3
+  }
+ },
+ "Lcory": {
+  "dimer_I_I": {
+   "dSASA_A2": 2485.9,
+   "heavy_atom_pairs_le4A": 154,
+   "residue_pairs_le4A": 41,
+   "interchain_N_O_pairs_le3.3A": 18,
+   "salt_bridges_le4A": 2,
+   "salt_bridges_le5.5A_list": {
+    "A:ARG52-B:ASP67": 3.31,
+    "A:ASP67-B:ARG52": 3.31
+   },
+   "severe_clashes_lt2.2A": 10,
+   "CC_overlaps_lt3.0A": 3,
+   "coulomb_eps4r_kcal": -1.3,
+   "charged_pairs_le6A_attractive": 4,
+   "charged_pairs_le6A_repulsive": 1,
+   "n_chains": 2
+  },
+  "dimer_II_II": {
+   "dSASA_A2": 2319.2,
+   "heavy_atom_pairs_le4A": 336,
+   "residue_pairs_le4A": 41,
+   "interchain_N_O_pairs_le3.3A": 27,
+   "salt_bridges_le4A": 0,
+   "salt_bridges_le5.5A_list": {},
+   "severe_clashes_lt2.2A": 14,
+   "CC_overlaps_lt3.0A": 26,
+   "coulomb_eps4r_kcal": 15.2,
+   "charged_pairs_le6A_attractive": 0,
+   "charged_pairs_le6A_repulsive": 0,
+   "n_chains": 2
+  },
+  "dimer_I_II": {
+   "dSASA_A2": 2419.3,
+   "heavy_atom_pairs_le4A": 237,
+   "residue_pairs_le4A": 47,
+   "interchain_N_O_pairs_le3.3A": 23,
+   "salt_bridges_le4A": 2,
+   "salt_bridges_le5.5A_list": {
+    "A:LYS75-B:GLU90": 2.39,
+    "A:ARG52-B:ASP70": 3.5
+   },
+   "severe_clashes_lt2.2A": 8,
+   "CC_overlaps_lt3.0A": 9,
+   "coulomb_eps4r_kcal": -8.4,
+   "charged_pairs_le6A_attractive": 2,
+   "charged_pairs_le6A_repulsive": 1,
+   "n_chains": 2
+  },
+  "3fold_I_I_I": {
+   "dSASA_A2": 3645.0,
+   "heavy_atom_pairs_le4A": 216,
+   "residue_pairs_le4A": 54,
+   "interchain_N_O_pairs_le3.3A": 15,
+   "salt_bridges_le4A": 3,
+   "salt_bridges_le5.5A_list": {
+    "A:GLU134-C:LYS130": 3.17,
+    "B:LYS130-C:GLU134": 3.17,
+    "A:LYS130-B:GLU134": 3.17
+   },
+   "severe_clashes_lt2.2A": 3,
+   "CC_overlaps_lt3.0A": 3,
+   "coulomb_eps4r_kcal": 24.9,
+   "charged_pairs_le6A_attractive": 3,
+   "charged_pairs_le6A_repulsive": 9,
+   "n_chains": 3
+  },
+  "3fold_II_II_II": {
+   "dSASA_A2": 4457.1,
+   "heavy_atom_pairs_le4A": 606,
+   "residue_pairs_le4A": 99,
+   "interchain_N_O_pairs_le3.3A": 72,
+   "salt_bridges_le4A": 3,
+   "salt_bridges_le5.5A_list": {
+    "A:ASP123-B:ARG117": 3.77,
+    "A:ARG117-C:ASP123": 3.77,
+    "B:ASP123-C:ARG117": 3.77
+   },
+   "severe_clashes_lt2.2A": 96,
+   "CC_overlaps_lt3.0A": 63,
+   "coulomb_eps4r_kcal": 60.8,
+   "charged_pairs_le6A_attractive": 3,
+   "charged_pairs_le6A_repulsive": 3,
+   "n_chains": 3
+  },
+  "3fold_I_I_II": {
+   "dSASA_A2": 3925.2,
+   "heavy_atom_pairs_le4A": 356,
+   "residue_pairs_le4A": 68,
+   "interchain_N_O_pairs_le3.3A": 33,
+   "salt_bridges_le4A": 3,
+   "salt_bridges_le5.5A_list": {
+    "B:ASP126-C:LYS132": 2.97,
+    "A:LYS130-B:GLU134": 3.17,
+    "B:GLU129-C:LYS132": 3.6
+   },
+   "severe_clashes_lt2.2A": 38,
+   "CC_overlaps_lt3.0A": 24,
+   "coulomb_eps4r_kcal": -19.3,
+   "charged_pairs_le6A_attractive": 6,
+   "charged_pairs_le6A_repulsive": 7,
+   "n_chains": 3
+  },
+  "3fold_I_II_II": {
+   "dSASA_A2": 4215.0,
+   "heavy_atom_pairs_le4A": 486,
+   "residue_pairs_le4A": 83,
+   "interchain_N_O_pairs_le3.3A": 52,
+   "salt_bridges_le4A": 3,
+   "salt_bridges_le5.5A_list": {
+    "A:ASP126-B:LYS132": 2.97,
+    "A:GLU129-B:LYS132": 3.6,
+    "B:ASP123-C:ARG117": 3.77
+   },
+   "severe_clashes_lt2.2A": 69,
+   "CC_overlaps_lt3.0A": 44,
+   "coulomb_eps4r_kcal": -7.4,
+   "charged_pairs_le6A_attractive": 6,
+   "charged_pairs_le6A_repulsive": 5,
+   "n_chains": 3
+  }
+ },
+ "Srace": {
+  "dimer_I_I": {
+   "dSASA_A2": 2456.6,
+   "heavy_atom_pairs_le4A": 123,
+   "residue_pairs_le4A": 36,
+   "interchain_N_O_pairs_le3.3A": 14,
+   "salt_bridges_le4A": 0,
+   "salt_bridges_le5.5A_list": {},
+   "severe_clashes_lt2.2A": 8,
+   "CC_overlaps_lt3.0A": 3,
+   "coulomb_eps4r_kcal": 6.4,
+   "charged_pairs_le6A_attractive": 2,
+   "charged_pairs_le6A_repulsive": 1,
+   "n_chains": 2
+  },
+  "dimer_II_II": {
+   "dSASA_A2": 2272.3,
+   "heavy_atom_pairs_le4A": 170,
+   "residue_pairs_le4A": 39,
+   "interchain_N_O_pairs_le3.3A": 16,
+   "salt_bridges_le4A": 2,
+   "salt_bridges_le5.5A_list": {
+    "A:ASP44-B:ARG78": 2.95,
+    "A:ARG78-B:ASP44": 2.95
+   },
+   "severe_clashes_lt2.2A": 4,
+   "CC_overlaps_lt3.0A": 6,
+   "coulomb_eps4r_kcal": 15.6,
+   "charged_pairs_le6A_attractive": 2,
+   "charged_pairs_le6A_repulsive": 3,
+   "n_chains": 2
+  },
+  "dimer_I_II": {
+   "dSASA_A2": 2301.6,
+   "heavy_atom_pairs_le4A": 139,
+   "residue_pairs_le4A": 41,
+   "interchain_N_O_pairs_le3.3A": 14,
+   "salt_bridges_le4A": 1,
+   "salt_bridges_le5.5A_list": {
+    "A:LYS75-B:GLU90": 2.69
+   },
+   "severe_clashes_lt2.2A": 3,
+   "CC_overlaps_lt3.0A": 2,
+   "coulomb_eps4r_kcal": -6.3,
+   "charged_pairs_le6A_attractive": 1,
+   "charged_pairs_le6A_repulsive": 1,
+   "n_chains": 2
+  },
+  "3fold_I_I_I": {
+   "dSASA_A2": 3292.0,
+   "heavy_atom_pairs_le4A": 174,
+   "residue_pairs_le4A": 54,
+   "interchain_N_O_pairs_le3.3A": 9,
+   "salt_bridges_le4A": 0,
+   "salt_bridges_le5.5A_list": {},
+   "severe_clashes_lt2.2A": 3,
+   "CC_overlaps_lt3.0A": 3,
+   "coulomb_eps4r_kcal": 32.9,
+   "charged_pairs_le6A_attractive": 0,
+   "charged_pairs_le6A_repulsive": 3,
+   "n_chains": 3
+  },
+  "3fold_II_II_II": {
+   "dSASA_A2": 3996.1,
+   "heavy_atom_pairs_le4A": 330,
+   "residue_pairs_le4A": 66,
+   "interchain_N_O_pairs_le3.3A": 21,
+   "salt_bridges_le4A": 0,
+   "salt_bridges_le5.5A_list": {},
+   "severe_clashes_lt2.2A": 0,
+   "CC_overlaps_lt3.0A": 3,
+   "coulomb_eps4r_kcal": -0.3,
+   "charged_pairs_le6A_attractive": 3,
+   "charged_pairs_le6A_repulsive": 3,
+   "n_chains": 3
+  },
+  "3fold_I_I_II": {
+   "dSASA_A2": 3524.1,
+   "heavy_atom_pairs_le4A": 233,
+   "residue_pairs_le4A": 56,
+   "interchain_N_O_pairs_le3.3A": 14,
+   "salt_bridges_le4A": 0,
+   "salt_bridges_le5.5A_list": {},
+   "severe_clashes_lt2.2A": 2,
+   "CC_overlaps_lt3.0A": 2,
+   "coulomb_eps4r_kcal": 3.4,
+   "charged_pairs_le6A_attractive": 2,
+   "charged_pairs_le6A_repulsive": 1,
+   "n_chains": 3
+  },
+  "3fold_I_II_II": {
+   "dSASA_A2": 3752.3,
+   "heavy_atom_pairs_le4A": 285,
+   "residue_pairs_le4A": 60,
+   "interchain_N_O_pairs_le3.3A": 18,
+   "salt_bridges_le4A": 0,
+   "salt_bridges_le5.5A_list": {},
+   "severe_clashes_lt2.2A": 1,
+   "CC_overlaps_lt3.0A": 2,
+   "coulomb_eps4r_kcal": -7.7,
+   "charged_pairs_le6A_attractive": 3,
+   "charged_pairs_le6A_repulsive": 1,
+   "n_chains": 3
+  }
+ }
+}

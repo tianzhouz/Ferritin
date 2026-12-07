@@ -1,0 +1,264 @@
+﻿INFO:
+available bundle cache has not been initialized yet
+INFO:
+UCSF ChimeraX version: 1.12 (2026-06-12)
+INFO:
+� 2016-2026 Regents of the University of California.  All rights reserved.
+INFO:
+Executing: open C:\\Users\\realm\\AppData\\Local\\Temp\\claude\\124ea0b85a46b3b2\\83d5bd0d-55e6-44cd-b317-a7beb11bf04e\\scratchpad\\verify_structure_inputs_ascii.cxc
+INFO:
+Executing: log text ===== superposition: AF A0A162U993 (1-165) onto 4ZJK chain A =====
+INFO:
+===== superposition: AF A0A162U993 (1-165) onto 4ZJK chain A =====
+INFO:
+Executing: open C:/Users/realm/.gemini/antigravity/brain/95d0e784-a977-49e4-9679-a3cd1f5ea3f2/scratch/data/4ZJK.pdb
+INFO:
+_4ZJK.pdb_ title:  
+**Five minutes iron loaded human H ferritin** [[more�info...]](cxcmd:log
+metadata #1)  
+  
+
+INFO:
+Chain information for 4ZJK.pdb #1  
+---  
+Chain | Description | UniProt  
+[A](cxcmd:select /A:5-176 "Select chain") | [ferritin heavy chain](cxcmd:sequence chain #1/A "Show sequence") | [FRIH_HUMAN](cxcmd:open P02794 from uniprot associate #1/A "Show annotations") [1-182](cxcmd:select #1/A:1-182 "Select sequence")  
+  
+
+INFO:
+Non-standard residues in 4ZJK.pdb #1  
+---  
+[CL](cxcmd:sel :CL "select residue") � [chloride
+ion](https://www.rcsb.org/ligand/CL "show residue info")  
+[FE2](cxcmd:sel :FE2 "select residue") � [Fe (II)
+ion](https://www.rcsb.org/ligand/FE2 "show residue info")  
+[MG](cxcmd:sel :MG "select residue") � [magnesium
+ion](https://www.rcsb.org/ligand/MG "show residue info")  
+  
+
+INFO:
+92 atoms have alternate locations. Control/examine alternate locations with
+**[Altloc Explorer](cxcmd:help help:user/tools/altlocexplorer.html)**
+[[start�tool...](cxcmd:ui tool show 'Altloc Explorer')] or the
+**[altlocs](cxcmd:help altlocs)** command.  
+
+INFO:
+24 atoms have anisotropic B-factors. Depict anisotropic information with
+**[Thermal Ellipsoids](cxcmd:help help:user/tools/thermalellipsoids.html)**
+[[start�tool...](cxcmd:ui tool show 'Thermal Ellipsoids')] or the
+**[aniso](cxcmd:help aniso)** command.  
+
+INFO:
+Executing: open C:/Users/realm/.gemini/antigravity/brain/95d0e784-a977-49e4-9679-a3cd1f5ea3f2/scratch/data/AF_A0A162U993.pdb
+INFO:
+Summary of feedback from opening
+C:/Users/realm/.gemini/antigravity/brain/95d0e784-a977-49e4-9679-a3cd1f5ea3f2/scratch/data/AF_A0A162U993.pdb  
+---  
+_warning_ | Ignored bad PDB record found on line 38  
+DBREF XXXX A 1 182 UNP A0A162U993 A0A162U993_PHYB8 1 182  
+  
+
+INFO:
+_AF_A0A162U993.pdb_ title:  
+**Alphafold monomer V2.0 prediction for ferritin (A0A162U993)**
+[[more�info...]](cxcmd:log metadata #2)  
+  
+
+INFO:
+Chain information for AF_A0A162U993.pdb #2  
+---  
+Chain | Description  
+[A](cxcmd:select #2/A:1-182 "Select chain") | [ferritin](cxcmd:sequence chain #2/A "Show sequence")  
+  
+
+INFO:
+Executing: matchmaker #2/A:1-165 to #1/A
+INFO:
+Computing secondary structure
+INFO:
+Parameters  
+---  
+Chain pairing | bb  
+Alignment algorithm | Needleman-Wunsch  
+Similarity matrix | BLOSUM-62  
+SS fraction | 0.3  
+Gap open (HH/SS/other) | 18/18/6  
+Gap extend | 1  
+SS matrix |  |  | H | S | O  
+---|---|---|---  
+H | 6 | -9 | -6  
+S |  | 6 | -6  
+O |  |  | 4  
+Iteration cutoff | 2  
+  
+
+INFO:
+Matchmaker 4ZJK.pdb, chain A (#1) with AF_A0A162U993.pdb, chain A (#2), sequence alignment score = 549.1
+STATUS:
+Matchmaker 4ZJK.pdb, chain A (#1) with AF_A0A162U993.pdb, chain A (#2), sequence alignment score = 549.1
+INFO:
+RMSD between 164 pruned atom pairs is 0.599 angstroms; (across all 165 pairs: 0.654)
+STATUS:
+RMSD between 164 pruned atom pairs is 0.599 angstroms; (across all 165 pairs: 0.654)
+INFO:
+
+INFO:
+Executing: close
+INFO:
+Executing: log text ===== superposition: AF A0A162U993 (1-165) onto 7URH chain A =====
+INFO:
+===== superposition: AF A0A162U993 (1-165) onto 7URH chain A =====
+INFO:
+Executing: open C:/Users/realm/.gemini/antigravity/brain/95d0e784-a977-49e4-9679-a3cd1f5ea3f2/scratch/data/7URH.pdb
+INFO:
+_7URH.pdb_ title:  
+**Crystal structure of ferritin 2 from caenorhabditis elegans, FTN-2**
+[[more�info...]](cxcmd:log metadata #1)  
+  
+
+INFO:
+Chain information for 7URH.pdb #1  
+---  
+Chain | Description | UniProt  
+[A](cxcmd:select /A:2-169 "Select chain") [C](cxcmd:select /C:2-169 "Select chain") [E](cxcmd:select /E:2-169 "Select chain") [G](cxcmd:select /G:2-169 "Select chain") [I](cxcmd:select /I:2-169 "Select chain") [K](cxcmd:select /K:2-169 "Select chain") | [ferritin](cxcmd:sequence chain #1/A#1/C#1/E#1/G#1/I#1/K "Show sequence") | [Q9TYS3_CAEEL](cxcmd:open Q9TYS3 from uniprot associate #1/A,C,E,G,I,K "Show annotations") [2-169](cxcmd:select #1/A,C,E,G,I,K:2-169 "Select sequence")  
+  
+
+INFO:
+Non-standard residues in 7URH.pdb #1  
+---  
+[FE](cxcmd:sel :FE "select residue") � [Fe (III)
+ion](https://www.rcsb.org/ligand/FE "show residue info")  
+[MPD](cxcmd:sel :MPD "select residue") �
+[(4S)-2-methyl-2,4-pentanediol](https://www.rcsb.org/ligand/MPD "show residue
+info")  
+  
+
+INFO:
+619 atoms have alternate locations. Control/examine alternate locations with
+**[Altloc Explorer](cxcmd:help help:user/tools/altlocexplorer.html)**
+[[start�tool...](cxcmd:ui tool show 'Altloc Explorer')] or the
+**[altlocs](cxcmd:help altlocs)** command.  
+
+INFO:
+Executing: open C:/Users/realm/.gemini/antigravity/brain/95d0e784-a977-49e4-9679-a3cd1f5ea3f2/scratch/data/AF_A0A162U993.pdb
+INFO:
+Summary of feedback from opening
+C:/Users/realm/.gemini/antigravity/brain/95d0e784-a977-49e4-9679-a3cd1f5ea3f2/scratch/data/AF_A0A162U993.pdb  
+---  
+_warning_ | Ignored bad PDB record found on line 38  
+DBREF XXXX A 1 182 UNP A0A162U993 A0A162U993_PHYB8 1 182  
+  
+
+INFO:
+_AF_A0A162U993.pdb_ title:  
+**Alphafold monomer V2.0 prediction for ferritin (A0A162U993)**
+[[more�info...]](cxcmd:log metadata #2)  
+  
+
+INFO:
+Chain information for AF_A0A162U993.pdb #2  
+---  
+Chain | Description  
+[A](cxcmd:select #2/A:1-182 "Select chain") | [ferritin](cxcmd:sequence chain #2/A "Show sequence")  
+  
+
+INFO:
+Executing: matchmaker #2/A:1-165 to #1/A
+INFO:
+Computing secondary structure
+INFO:
+Parameters  
+---  
+Chain pairing | bb  
+Alignment algorithm | Needleman-Wunsch  
+Similarity matrix | BLOSUM-62  
+SS fraction | 0.3  
+Gap open (HH/SS/other) | 18/18/6  
+Gap extend | 1  
+SS matrix |  |  | H | S | O  
+---|---|---|---  
+H | 6 | -9 | -6  
+S |  | 6 | -6  
+O |  |  | 4  
+Iteration cutoff | 2  
+  
+
+INFO:
+Matchmaker 7URH.pdb, chain A (#1) with AF_A0A162U993.pdb, chain A (#2), sequence alignment score = 545.7
+STATUS:
+Matchmaker 7URH.pdb, chain A (#1) with AF_A0A162U993.pdb, chain A (#2), sequence alignment score = 545.7
+INFO:
+RMSD between 162 pruned atom pairs is 0.478 angstroms; (across all 164 pairs: 0.638)
+STATUS:
+RMSD between 162 pruned atom pairs is 0.478 angstroms; (across all 164 pairs: 0.638)
+INFO:
+
+INFO:
+Executing: close
+INFO:
+Executing: log text ===== clashes between chains: Pblak noTail 24-mer =====
+INFO:
+===== clashes between chains: Pblak noTail 24-mer =====
+INFO:
+Executing: open C:/Users/realm/.gemini/antigravity/scratch/Honours_Ferritin_Pipeline/structures_24mer/Pblak_A0A162U993_noTail_24mer.pdb
+INFO:
+Chain information for Pblak_A0A162U993_noTail_24mer.pdb #1  
+---  
+Chain | Description  
+[A](cxcmd:select /A:1-165 "Select chain") [B](cxcmd:select /B:1-165 "Select chain") [C](cxcmd:select /C:1-165 "Select chain") [D](cxcmd:select /D:1-165 "Select chain") [E](cxcmd:select /E:1-165 "Select chain") [F](cxcmd:select /F:1-165 "Select chain") [G](cxcmd:select /G:1-165 "Select chain") [H](cxcmd:select /H:1-165 "Select chain") [I](cxcmd:select /I:1-165 "Select chain") [J](cxcmd:select /J:1-165 "Select chain") [K](cxcmd:select /K:1-165 "Select chain") [L](cxcmd:select /L:1-165 "Select chain") [M](cxcmd:select /M:1-165 "Select chain") [N](cxcmd:select /N:1-165 "Select chain") [O](cxcmd:select /O:1-165 "Select chain") [P](cxcmd:select /P:1-165 "Select chain") [Q](cxcmd:select /Q:1-165 "Select chain") [R](cxcmd:select /R:1-165 "Select chain") [S](cxcmd:select /S:1-165 "Select chain") [T](cxcmd:select /T:1-165 "Select chain") [U](cxcmd:select /U:1-165 "Select chain") [V](cxcmd:select /V:1-165 "Select chain") [W](cxcmd:select /W:1-165 "Select chain") [X](cxcmd:select /X:1-165 "Select chain") | [No description available](cxcmd:sequence chain #1/A#1/B#1/C#1/D#1/E#1/F#1/G#1/H#1/I#1/J#1/K#1/L#1/M#1/N#1/O#1/P#1/Q#1/R#1/S#1/T#1/U#1/V#1/W#1/X "Show sequence")  
+  
+
+INFO:
+Executing: clashes #1 restrict cross makePseudobonds false log false saveFile C:/Users/realm/AppData/Local/Temp/claude/124ea0b85a46b3b2/83d5bd0d-55e6-44cd-b317-a7beb11bf04e/scratchpad/clashes_Pblak_noTail.txt
+INFO:
+No clashes
+STATUS:
+No clashes
+INFO:
+Executing: close
+INFO:
+Executing: log text ===== clashes between chains: HuHF 4ZJK 24-mer =====
+INFO:
+===== clashes between chains: HuHF 4ZJK 24-mer =====
+INFO:
+Executing: open C:/Users/realm/.gemini/antigravity/scratch/Honours_Ferritin_Pipeline/structures_24mer/HuHF_P02794_4ZJK_24mer.pdb
+INFO:
+Chain information for HuHF_P02794_4ZJK_24mer.pdb #1  
+---  
+Chain | Description  
+[A](cxcmd:select /A:6-177 "Select chain") [B](cxcmd:select /B:6-177 "Select chain") [C](cxcmd:select /C:6-177 "Select chain") [D](cxcmd:select /D:6-177 "Select chain") [E](cxcmd:select /E:6-177 "Select chain") [F](cxcmd:select /F:6-177 "Select chain") [G](cxcmd:select /G:6-177 "Select chain") [H](cxcmd:select /H:6-177 "Select chain") [I](cxcmd:select /I:6-177 "Select chain") [J](cxcmd:select /J:6-177 "Select chain") [K](cxcmd:select /K:6-177 "Select chain") [L](cxcmd:select /L:6-177 "Select chain") [M](cxcmd:select /M:6-177 "Select chain") [N](cxcmd:select /N:6-177 "Select chain") [O](cxcmd:select /O:6-177 "Select chain") [P](cxcmd:select /P:6-177 "Select chain") [Q](cxcmd:select /Q:6-177 "Select chain") [R](cxcmd:select /R:6-177 "Select chain") [S](cxcmd:select /S:6-177 "Select chain") [T](cxcmd:select /T:6-177 "Select chain") [U](cxcmd:select /U:6-177 "Select chain") [V](cxcmd:select /V:6-177 "Select chain") [W](cxcmd:select /W:6-177 "Select chain") [X](cxcmd:select /X:6-177 "Select chain") | [No description available](cxcmd:sequence chain #1/A#1/B#1/C#1/D#1/E#1/F#1/G#1/H#1/I#1/J#1/K#1/L#1/M#1/N#1/O#1/P#1/Q#1/R#1/S#1/T#1/U#1/V#1/W#1/X "Show sequence")  
+  
+
+INFO:
+Executing: clashes #1 restrict cross makePseudobonds false log false saveFile C:/Users/realm/AppData/Local/Temp/claude/124ea0b85a46b3b2/83d5bd0d-55e6-44cd-b317-a7beb11bf04e/scratchpad/clashes_HuHF_4ZJK.txt
+INFO:
+No clashes
+STATUS:
+No clashes
+INFO:
+Executing: close
+INFO:
+Executing: log text ===== clashes between chains: FTN-2 7URH 24-mer =====
+INFO:
+===== clashes between chains: FTN-2 7URH 24-mer =====
+INFO:
+Executing: open C:/Users/realm/.gemini/antigravity/scratch/Honours_Ferritin_Pipeline/structures_24mer/CeFTN2_Q9TYS3_7URH_24mer.pdb
+INFO:
+Chain information for CeFTN2_Q9TYS3_7URH_24mer.pdb #1  
+---  
+Chain | Description  
+[A](cxcmd:select /A:2-169 "Select chain") [B](cxcmd:select /B:2-169 "Select chain") [C](cxcmd:select /C:2-169 "Select chain") [D](cxcmd:select /D:2-169 "Select chain") [E](cxcmd:select /E:2-169 "Select chain") [F](cxcmd:select /F:2-169 "Select chain") [G](cxcmd:select /G:2-169 "Select chain") [H](cxcmd:select /H:2-169 "Select chain") [I](cxcmd:select /I:2-169 "Select chain") [J](cxcmd:select /J:2-169 "Select chain") [K](cxcmd:select /K:2-169 "Select chain") [L](cxcmd:select /L:2-169 "Select chain") [M](cxcmd:select /M:2-169 "Select chain") [N](cxcmd:select /N:2-169 "Select chain") [O](cxcmd:select /O:2-169 "Select chain") [P](cxcmd:select /P:2-169 "Select chain") [Q](cxcmd:select /Q:2-169 "Select chain") [R](cxcmd:select /R:2-169 "Select chain") [S](cxcmd:select /S:2-169 "Select chain") [T](cxcmd:select /T:2-169 "Select chain") [U](cxcmd:select /U:2-169 "Select chain") [V](cxcmd:select /V:2-169 "Select chain") [W](cxcmd:select /W:2-169 "Select chain") [X](cxcmd:select /X:2-169 "Select chain") | [No description available](cxcmd:sequence chain #1/A#1/B#1/C#1/D#1/E#1/F#1/G#1/H#1/I#1/J#1/K#1/L#1/M#1/N#1/O#1/P#1/Q#1/R#1/S#1/T#1/U#1/V#1/W#1/X "Show sequence")  
+  
+
+INFO:
+Executing: clashes #1 restrict cross makePseudobonds false log false saveFile C:/Users/realm/AppData/Local/Temp/claude/124ea0b85a46b3b2/83d5bd0d-55e6-44cd-b317-a7beb11bf04e/scratchpad/clashes_FTN2_7URH.txt
+INFO:
+No clashes
+STATUS:
+No clashes
+INFO:
+Executing: close
+INFO:
+executed verify_structure_inputs_ascii.cxc
+STATUS:
+executed verify_structure_inputs_ascii.cxc

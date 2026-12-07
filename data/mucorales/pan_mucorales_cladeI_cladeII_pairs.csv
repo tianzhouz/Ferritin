@@ -1,0 +1,16 @@
+family,genus,species,organism,taxon_id,n_clade_I,clade_I_accs,clade_I_orfs,clade_I_refseq,clade_I_lens,n_clade_II,clade_II_accs,clade_II_orfs,clade_II_refseq,clade_II_lens,pair_identity_pct,II_R52,II_D67,II_E23,II_E58,II_H61,II_E102,II_Q136,II_V105,II_D117,II_D126,II_E129
+Lichtheimiaceae,Lichtheimia,Lichtheimia corymbifera,Lichtheimia corymbifera JMRC:FSU:9682,1263082,1,A0A068SE08,LCOR_11038.1,,179,1,A0A068S5M1,LCOR_08103.1,,181,41.9,L,D,D,E,R,E,R,V,I,H,K
+Lichtheimiaceae,Lichtheimia,Lichtheimia ornata,Lichtheimia ornata,688661,1,A0AAD7XY72,O0I10_010018,XP_058339236.1,179,1,A0AAD7V9Q5,O0I10_002776,XP_058346423.1,181,41.9,L,D,D,E,R,E,R,V,I,H,K
+Lichtheimiaceae,Phascolomyces,Phascolomyces articulosus,Phascolomyces articulosus,60185,1,A0AAD5K160,BDA99DRAFT_508933,,179,1,A0AAD5PJJ7,BDA99DRAFT_494258,,179,47.5,L,D,D,E,R,E,R,V,L,H,K
+Mucoraceae,Apophysomyces,Apophysomyces ossiformis,Apophysomyces ossiformis,679940,1,A0A8H7BQT7,EC973_006718,,181,1,A0A8H7EL92,FER3HCH;EC973_004843,,178,43.8,L,D,E,Q,R,E,R,I,I,Q,K
+Mucoraceae,Helicostylum,Helicostylum pulchrum,Helicostylum pulchrum,562976,1,A0ABP9Y3V0,HPULCUR_007119,,182,1,A0ABP9XYX0,HPULCUR_005369,,178,47.2,H,D,Y,E,L,E,K,V,Y,H,K
+Mucoraceae,Mucor,Mucor ambiguus,Mucor ambiguus,91626,1,A0A0C9M448,MAM1_0051d03377,,183,1,A0A0C9MD09,MAM1_0002c00195,,178,45.5,H,D,Y,E,M,E,K,V,I,H,K
+Mucoraceae,Mucor,Mucor circinelloides,Mucor circinelloides f. circinelloides (strain 1006PhL),1220926,1,S2KFA4,HMPREF1544_02094,,183,1,S2J7C4,HMPREF1544_09065,,174,43.7,H,D,Y,E,M,E,K,V,I,H,K
+Mucoraceae,Mucor,Mucor flavus,Mucor flavus,439312,1,A0ABP9YT30,MFLAVUS_003445,,182,1,A0ABP9Z6V8,MFLAVUS_008370,,185,45.6,H,D,Y,E,L,E,K,V,Y,H,K
+Mucoraceae,Mucor,Mucor lusitanicus,Mucor lusitanicus CBS 277.49,747725,1,A0A162QTU5,MUCCIDRAFT_155949,,183,1,A0A168KXN4,MUCCIDRAFT_171518,,154,44.8,H,D,Y,E,M,E,K,V,I,H,K
+Mucoraceae,Mucor,Mucor plumbeus,Mucor plumbeus,97098,1,A0A8H7V1X5,INT46_010281,,191,1,A0A8H7QE59,INT46_002403,,190,43.2,H,D,Y,E,M,E,K,V,I,H,K
+Mucoraceae,Mucor,Mucor saturninus,Mucor saturninus,64648,1,A0A8H7R3D5,INT47_008205,,182,1,A0A8H7QZS5,INT47_006768,,178,43.3,H,D,Y,E,L,E,K,V,L,H,K
+Mucoraceae,Mucor,Mucor velutinosus,Mucor velutinosus,708070,1,A0AAN7DMC7,ATC70_010220,XP_064686642.1,183,1,A0AAN7I0V4,ATC70_011721,XP_064683409.1,178,44.4,H,D,Y,E,M,E,K,V,I,H,K
+Rhizopodaceae,Rhizopus,Rhizopus azygosporus,Rhizopus azygosporus,86630,2,A0A367JDY7;A0A367JXK6,FER3HCH_3;CU097_010421;FER3HCH_1;CU097_000106,;,184;133,1,A0A367K5L2,FER3HCH_2;CU097_004553,,177,47.5,Q,D,Y,E,L,E,K,V,A,H,K
+Rhizopodaceae,Rhizopus,Rhizopus microsporus,Rhizopus microsporus ATCC 52813,1340429,1,A0A2G4SSQ9,RHIMIDRAFT_18998,XP_023465511.1,184,1,A0A2G4T6L1,RHIMIDRAFT_266607,XP_023470361.1,177,48.0,H,D,Y,E,L,E,K,V,A,H,K
+Syncephalastraceae,Syncephalastrum,Syncephalastrum racemosum,Syncephalastrum racemosum,13706,1,A0A1X2HDK2,BCR43DRAFT_492357,,182,1,A0A1X2HJA9,BCR43DRAFT_488716,,181,51.9,L,D,E,E,R,E,R,V,A,H,K

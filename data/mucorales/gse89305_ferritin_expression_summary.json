@@ -1,0 +1,97 @@
+{
+  "bioproject": "PRJNA351268",
+  "geo": "GSE89305",
+  "sra": "SRP092261",
+  "samples": [
+    "ph_13f_wb-1",
+    "ph_13f_wb-2",
+    "ph_13f_wb-3",
+    "ph_13f_alone-1",
+    "ph_13f_alone-2",
+    "ph_13f_alone-3"
+  ],
+  "library_totals": [
+    1691861,
+    2177486,
+    971759,
+    1634440,
+    2135186,
+    2727147
+  ],
+  "genes": {
+    "18998": {
+      "jgi_name": "jgi.p|Rhimi1_1|18998",
+      "cds_kb": 0.552,
+      "raw_counts": [
+        173,
+        296,
+        122,
+        202,
+        331,
+        374
+      ],
+      "cpm": [
+        102.254,
+        135.937,
+        125.545,
+        123.59,
+        155.022,
+        137.14
+      ],
+      "cpm_mean_all": 129.91,
+      "cpm_mean_wb": 121.25,
+      "cpm_mean_alone": 138.58,
+      "cds_rpkm_mean_all": 235.35,
+      "edgeR": {
+        "logFC": -0.227848111,
+        "logCPM": 7.039348663,
+        "PValue": 0.115705754,
+        "FDR": 0.471907495
+      },
+      "percentile_all_genes": 86.1
+    },
+    "266607": {
+      "jgi_name": "jgi.p|Rhimi1_1|266607",
+      "cds_kb": 0.531,
+      "raw_counts": [
+        9,
+        13,
+        7,
+        9,
+        8,
+        16
+      ],
+      "cpm": [
+        5.32,
+        5.97,
+        7.203,
+        5.506,
+        3.747,
+        5.867
+      ],
+      "cpm_mean_all": 5.6,
+      "cpm_mean_wb": 6.16,
+      "cpm_mean_alone": 5.04,
+      "cds_rpkm_mean_all": 10.55,
+      "edgeR": {
+        "logFC": 0.205313641,
+        "logCPM": 2.709098961,
+        "PValue": 0.609278622,
+        "FDR": 0.934696079
+      },
+      "percentile_all_genes": 28.2
+    }
+  },
+  "cladeI_to_cladeII_cpm_ratio": {
+    "per_sample": [
+      19.22,
+      22.77,
+      17.43,
+      22.45,
+      41.37,
+      23.37
+    ],
+    "mean": 24.44,
+    "median": 22.61
+  }
+}

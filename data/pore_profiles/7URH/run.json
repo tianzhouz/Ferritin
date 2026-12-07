@@ -1,0 +1,222 @@
+{
+  "input_name": "7URH.pdb",
+  "input_decompressed_sha256": "9a4cf514f3f265ccd6bbdc5cdf000f39138bda604dddc562ef0629f8212bbd19",
+  "assembly": "1",
+  "model": "first",
+  "inner_A": 35,
+  "outer_A": 60,
+  "grid_spacing_A": 0.25,
+  "element_radii_A": {
+    "C": 1.7,
+    "N": 1.55,
+    "O": 1.52,
+    "S": 1.8,
+    "P": 1.8,
+    "SE": 1.9
+  },
+  "input_center_A": [
+    4.810966440042345e-16,
+    1.0362081563168128e-15,
+    39.44455555555555
+  ],
+  "aligned_basis_rows": [
+    [
+      0.0,
+      -9.189703991674275e-17,
+      -1.0
+    ],
+    [
+      0.48616408329271765,
+      0.8738675438052104,
+      -5.551115123125783e-17
+    ],
+    [
+      0.8738675438052105,
+      -0.48616408329271765,
+      0.0
+    ]
+  ],
+  "symmetry": {
+    "common_CA": 168,
+    "max_CA_fit_rmsd_A": 0.07628175203667399,
+    "max_rotation_center_error_A": 0.4144605020666304,
+    "max_axis_error_deg": 0.30402998372735457,
+    "rotation_counts_0_90_120_180": [
+      1,
+      6,
+      8,
+      9
+    ]
+  },
+  "geometry_atom_count": 32784,
+  "chain_map": [
+    {
+      "output": "A",
+      "source": "A",
+      "block": 1,
+      "operator": "1",
+      "atoms": 1757
+    },
+    {
+      "output": "B",
+      "source": "C",
+      "block": 1,
+      "operator": "1",
+      "atoms": 1731
+    },
+    {
+      "output": "C",
+      "source": "E",
+      "block": 1,
+      "operator": "1",
+      "atoms": 1721
+    },
+    {
+      "output": "D",
+      "source": "G",
+      "block": 1,
+      "operator": "1",
+      "atoms": 1658
+    },
+    {
+      "output": "E",
+      "source": "I",
+      "block": 1,
+      "operator": "1",
+      "atoms": 1724
+    },
+    {
+      "output": "F",
+      "source": "K",
+      "block": 1,
+      "operator": "1",
+      "atoms": 1682
+    },
+    {
+      "output": "G",
+      "source": "A",
+      "block": 1,
+      "operator": "2",
+      "atoms": 1757
+    },
+    {
+      "output": "H",
+      "source": "C",
+      "block": 1,
+      "operator": "2",
+      "atoms": 1731
+    },
+    {
+      "output": "I",
+      "source": "E",
+      "block": 1,
+      "operator": "2",
+      "atoms": 1721
+    },
+    {
+      "output": "J",
+      "source": "G",
+      "block": 1,
+      "operator": "2",
+      "atoms": 1658
+    },
+    {
+      "output": "K",
+      "source": "I",
+      "block": 1,
+      "operator": "2",
+      "atoms": 1724
+    },
+    {
+      "output": "L",
+      "source": "K",
+      "block": 1,
+      "operator": "2",
+      "atoms": 1682
+    },
+    {
+      "output": "M",
+      "source": "A",
+      "block": 1,
+      "operator": "3",
+      "atoms": 1757
+    },
+    {
+      "output": "N",
+      "source": "C",
+      "block": 1,
+      "operator": "3",
+      "atoms": 1731
+    },
+    {
+      "output": "O",
+      "source": "E",
+      "block": 1,
+      "operator": "3",
+      "atoms": 1721
+    },
+    {
+      "output": "P",
+      "source": "G",
+      "block": 1,
+      "operator": "3",
+      "atoms": 1658
+    },
+    {
+      "output": "Q",
+      "source": "I",
+      "block": 1,
+      "operator": "3",
+      "atoms": 1724
+    },
+    {
+      "output": "R",
+      "source": "K",
+      "block": 1,
+      "operator": "3",
+      "atoms": 1682
+    },
+    {
+      "output": "S",
+      "source": "A",
+      "block": 1,
+      "operator": "4",
+      "atoms": 1757
+    },
+    {
+      "output": "T",
+      "source": "C",
+      "block": 1,
+      "operator": "4",
+      "atoms": 1731
+    },
+    {
+      "output": "U",
+      "source": "E",
+      "block": 1,
+      "operator": "4",
+      "atoms": 1721
+    },
+    {
+      "output": "V",
+      "source": "G",
+      "block": 1,
+      "operator": "4",
+      "atoms": 1658
+    },
+    {
+      "output": "W",
+      "source": "I",
+      "block": 1,
+      "operator": "4",
+      "atoms": 1724
+    },
+    {
+      "output": "X",
+      "source": "K",
+      "block": 1,
+      "operator": "4",
+      "atoms": 1682
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+# ChimeraX independent check of structure inputs (run: ChimeraX-console.exe --nogui --exit verify_structure_inputs.cxc)
+log text ===== superposition: AF A0A162U993 (1-165) onto 4ZJK chain A =====
+open C:/Users/realm/.gemini/antigravity/brain/95d0e784-a977-49e4-9679-a3cd1f5ea3f2/scratch/data/4ZJK.pdb
+open C:/Users/realm/.gemini/antigravity/brain/95d0e784-a977-49e4-9679-a3cd1f5ea3f2/scratch/data/AF_A0A162U993.pdb
+matchmaker #2/A:1-165 to #1/A
+close
+log text ===== superposition: AF A0A162U993 (1-165) onto 7URH chain A =====
+open C:/Users/realm/.gemini/antigravity/brain/95d0e784-a977-49e4-9679-a3cd1f5ea3f2/scratch/data/7URH.pdb
+open C:/Users/realm/.gemini/antigravity/brain/95d0e784-a977-49e4-9679-a3cd1f5ea3f2/scratch/data/AF_A0A162U993.pdb
+matchmaker #2/A:1-165 to #1/A
+close
+log text ===== clashes between chains: Pblak noTail 24-mer =====
+open C:/Users/realm/.gemini/antigravity/scratch/Honours_Ferritin_Pipeline/structures_24mer/Pblak_A0A162U993_noTail_24mer.pdb
+clashes #1 restrict cross makePseudobonds false log false saveFile C:/Users/realm/AppData/Local/Temp/claude/124ea0b85a46b3b2/83d5bd0d-55e6-44cd-b317-a7beb11bf04e/scratchpad/clashes_Pblak_noTail.txt
+close
+log text ===== clashes between chains: HuHF 4ZJK 24-mer =====
+open C:/Users/realm/.gemini/antigravity/scratch/Honours_Ferritin_Pipeline/structures_24mer/HuHF_P02794_4ZJK_24mer.pdb
+clashes #1 restrict cross makePseudobonds false log false saveFile C:/Users/realm/AppData/Local/Temp/claude/124ea0b85a46b3b2/83d5bd0d-55e6-44cd-b317-a7beb11bf04e/scratchpad/clashes_HuHF_4ZJK.txt
+close
+log text ===== clashes between chains: FTN-2 7URH 24-mer =====
+open C:/Users/realm/.gemini/antigravity/scratch/Honours_Ferritin_Pipeline/structures_24mer/CeFTN2_Q9TYS3_7URH_24mer.pdb
+clashes #1 restrict cross makePseudobonds false log false saveFile C:/Users/realm/AppData/Local/Temp/claude/124ea0b85a46b3b2/83d5bd0d-55e6-44cd-b317-a7beb11bf04e/scratchpad/clashes_FTN2_7URH.txt
+close

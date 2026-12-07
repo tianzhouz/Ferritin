@@ -1,0 +1,4 @@
+{"tag": "Lcory_3fold_I_I_I", "n_atoms": 7980, "dE_int_kcal_reps": [-106.1], "dE_int_mean_kcal": -106.1, "wall_s": 426}
+{"tag": "Lcory_3fold_II_II_II", "n_atoms": 8325, "dE_int_kcal_reps": [-39.2], "dE_int_mean_kcal": -39.2, "wall_s": 2153}
+{"tag": "Lcory_3fold_I_I_II", "n_atoms": 8095, "dE_int_kcal_reps": [-126.2], "dE_int_mean_kcal": -126.2, "wall_s": 3718}
+{"tag": "Lcory_3fold_I_II_II", "n_atoms": 8210, "dE_int_kcal_reps": [-131.7], "dE_int_mean_kcal": -131.7, "wall_s": 2148}

@@ -1,0 +1,1429 @@
+{
+  "biomt_frame": "4ZJK_octahedral (dimer=BIOMT 1+22; 3fold=BIOMT 1+5+9)",
+  "species": {
+    "Rmicr": {
+      "name": "Rhizopus microsporus ATCC 52813",
+      "monomers": {
+        "I": {
+          "accession": "A0A2G4SSQ9",
+          "full_len": 184,
+          "core_resi_range": [
+            1,
+            169
+          ],
+          "core_len": 169,
+          "core_mean_plddt": 97.6,
+          "rmsd_to_4ZJK_CA_A": 0.754,
+          "n_superposed_CA": 153,
+          "sites_mapped": {
+            "R52": "R52",
+            "D67": "D67",
+            "E23": "E23",
+            "E58": "E58",
+            "H61": "H61",
+            "E102": "E102",
+            "V105": "V105",
+            "D117": "D117",
+            "D126": "D126",
+            "E129": "E129",
+            "Q136": "Q136"
+          },
+          "intrabundle_Q136_staple": {
+            "Q136_site": "Q136",
+            "E58_site": "E58",
+            "E102_site": "E102",
+            "to_E58": {
+              "dist_A": 4.915,
+              "atoms": "NE2-OE1"
+            },
+            "to_E102": {
+              "dist_A": 2.758,
+              "atoms": "NE2-OE2"
+            }
+          }
+        },
+        "II": {
+          "accession": "A0A2G4T6L1",
+          "full_len": 177,
+          "core_resi_range": [
+            3,
+            172
+          ],
+          "core_len": 170,
+          "core_mean_plddt": 94.11,
+          "rmsd_to_4ZJK_CA_A": 0.796,
+          "n_superposed_CA": 154,
+          "sites_mapped": {
+            "R52": "H55",
+            "D67": "D70",
+            "E23": "Y26",
+            "E58": "E61",
+            "H61": "L64",
+            "E102": "E105",
+            "V105": "V108",
+            "D117": "A120",
+            "D126": "H129",
+            "E129": "K132",
+            "Q136": "K139"
+          },
+          "intrabundle_Q136_staple": {
+            "Q136_site": "K139",
+            "E58_site": "E61",
+            "E102_site": "E105",
+            "to_E58": {
+              "dist_A": 2.662,
+              "atoms": "NZ-OE1"
+            },
+            "to_E102": {
+              "dist_A": 2.734,
+              "atoms": "NZ-OE2"
+            }
+          }
+        }
+      },
+      "dimers": {
+        "I_I": {
+          "heavy_atom_pairs_le_4A": 108,
+          "residue_pairs_le_4A": 36,
+          "residues_A": 23,
+          "residues_B": 23,
+          "contacts_lt_2.5A": 17,
+          "severe_clashes_lt_2.0A": 13,
+          "min_heavy_dist_A": 0.656,
+          "clashes_lt_2.0A_list": [
+            "A:ARG59.CD-B:ARG59.NH1=1.89A",
+            "A:ARG59.NE-B:ARG59.NH1=0.98A",
+            "A:ARG59.NH1-B:ARG59.CD=1.89A",
+            "A:ARG59.NH1-B:ARG59.NE=0.98A",
+            "A:ARG59.NH1-B:ARG59.NH1=1.32A",
+            "A:ARG59.NH1-B:ARG59.NH2=1.94A",
+            "A:ARG59.NH1-B:ARG59.CZ=0.66A",
+            "A:ARG59.NH2-B:ARG59.NH1=1.94A",
+            "A:ARG59.NH2-B:ARG59.NH2=0.91A",
+            "A:ARG59.NH2-B:ARG59.CZ=1.60A"
+          ],
+          "salt_bridges_le_5.5A": [
+            {
+              "pair": "A:ARG75.NH2 <-> B:ASP87.OD2",
+              "A_res": "ARG75",
+              "B_res": "ASP87",
+              "dist_A": 3.669
+            },
+            {
+              "pair": "A:ASP87.OD2 <-> B:ARG75.NH2",
+              "A_res": "ASP87",
+              "B_res": "ARG75",
+              "dist_A": 3.669
+            },
+            {
+              "pair": "A:GLU56.OE1 <-> B:ARG59.NH2",
+              "A_res": "GLU56",
+              "B_res": "ARG59",
+              "dist_A": 4.6
+            },
+            {
+              "pair": "A:ARG59.NH2 <-> B:GLU56.OE1",
+              "A_res": "ARG59",
+              "B_res": "GLU56",
+              "dist_A": 4.6
+            },
+            {
+              "pair": "A:ARG52.NH1 <-> B:ASP67.OD2",
+              "A_res": "ARG52",
+              "B_res": "ASP67",
+              "dist_A": 5.07
+            },
+            {
+              "pair": "A:ASP67.OD2 <-> B:ARG52.NH1",
+              "A_res": "ASP67",
+              "B_res": "ARG52",
+              "dist_A": 5.07
+            }
+          ],
+          "same_charge_repulsions_le_5.5A": [
+            {
+              "pair": "A:ARG59.NH2 <-> B:ARG59.NH2",
+              "dist_A": 0.912
+            },
+            {
+              "pair": "A:GLU48.OE1 <-> B:ASP67.OD1",
+              "dist_A": 5.185
+            },
+            {
+              "pair": "A:ASP67.OD1 <-> B:GLU48.OE1",
+              "dist_A": 5.185
+            }
+          ],
+          "pdb_path": "C:\\Users\\realm\\.gemini\\antigravity\\scratch\\Honours_Ferritin_Pipeline\\pan_mucorales\\conspecific_assemblies\\Rmicr_dimer_I_I.pdb"
+        },
+        "II_II": {
+          "heavy_atom_pairs_le_4A": 97,
+          "residue_pairs_le_4A": 35,
+          "residues_A": 22,
+          "residues_B": 22,
+          "contacts_lt_2.5A": 4,
+          "severe_clashes_lt_2.0A": 0,
+          "min_heavy_dist_A": 2.287,
+          "clashes_lt_2.0A_list": [],
+          "salt_bridges_le_5.5A": [],
+          "same_charge_repulsions_le_5.5A": [
+            {
+              "pair": "A:ASP41.OD2 <-> B:ASP70.OD1",
+              "dist_A": 3.46
+            },
+            {
+              "pair": "A:ASP70.OD1 <-> B:ASP41.OD2",
+              "dist_A": 3.46
+            }
+          ],
+          "pdb_path": "C:\\Users\\realm\\.gemini\\antigravity\\scratch\\Honours_Ferritin_Pipeline\\pan_mucorales\\conspecific_assemblies\\Rmicr_dimer_II_II.pdb"
+        },
+        "I_II": {
+          "heavy_atom_pairs_le_4A": 88,
+          "residue_pairs_le_4A": 30,
+          "residues_A": 21,
+          "residues_B": 19,
+          "contacts_lt_2.5A": 5,
+          "severe_clashes_lt_2.0A": 0,
+          "min_heavy_dist_A": 2.2,
+          "clashes_lt_2.0A_list": [],
+          "salt_bridges_le_5.5A": [
+            {
+              "pair": "A:ARG59.NH2 <-> B:GLU59.OE1",
+              "A_res": "ARG59",
+              "B_res": "GLU59",
+              "dist_A": 4.663
+            },
+            {
+              "pair": "A:ARG52.NH1 <-> B:ASP70.OD2",
+              "A_res": "ARG52",
+              "B_res": "ASP70",
+              "dist_A": 4.866
+            }
+          ],
+          "same_charge_repulsions_le_5.5A": [
+            {
+              "pair": "A:ASP67.OD1 <-> B:ASP41.OD2",
+              "dist_A": 3.188
+            },
+            {
+              "pair": "A:ARG59.NH1 <-> B:ARG27.NH1",
+              "dist_A": 4.982
+            },
+            {
+              "pair": "A:GLU48.OE1 <-> B:ASP70.OD1",
+              "dist_A": 5.021
+            }
+          ],
+          "pdb_path": "C:\\Users\\realm\\.gemini\\antigravity\\scratch\\Honours_Ferritin_Pipeline\\pan_mucorales\\conspecific_assemblies\\Rmicr_dimer_I_II.pdb"
+        }
+      },
+      "trimers": {
+        "I_I_I": {
+          "c3_bottleneck_radius_A": 0.71,
+          "c3_bottleneck_z_A": 51.4,
+          "interchain_clashes_lt_2.0A": 3,
+          "e129_min_interchain_pairs": [
+            {
+              "pair": "A:E129.OE2 <-> B:E129.OE2",
+              "dist_A": 4.173,
+              "type": "repulsive_--"
+            },
+            {
+              "pair": "A:E129.OE2 <-> C:E129.OE2",
+              "dist_A": 4.173,
+              "type": "repulsive_--"
+            },
+            {
+              "pair": "B:E129.OE2 <-> C:E129.OE2",
+              "dist_A": 4.173,
+              "type": "repulsive_--"
+            },
+            {
+              "pair": "A:E129.OE1 <-> B:E129.OE2",
+              "dist_A": 5.179,
+              "type": "repulsive_--"
+            },
+            {
+              "pair": "A:E129.OE2 <-> C:E129.OE1",
+              "dist_A": 5.179,
+              "type": "repulsive_--"
+            },
+            {
+              "pair": "B:E129.OE1 <-> C:E129.OE2",
+              "dist_A": 5.179,
+              "type": "repulsive_--"
+            }
+          ],
+          "pdb_path": "C:\\Users\\realm\\.gemini\\antigravity\\scratch\\Honours_Ferritin_Pipeline\\pan_mucorales\\conspecific_assemblies\\Rmicr_3fold_I_I_I.pdb"
+        },
+        "II_II_II": {
+          "c3_bottleneck_radius_A": 0.76,
+          "c3_bottleneck_z_A": 46.2,
+          "interchain_clashes_lt_2.0A": 6,
+          "e129_min_interchain_pairs": [
+            {
+              "pair": "A:K132.NZ <-> B:K132.NZ",
+              "dist_A": 4.443,
+              "type": "repulsive_++"
+            },
+            {
+              "pair": "A:K132.NZ <-> C:K132.NZ",
+              "dist_A": 4.443,
+              "type": "repulsive_++"
+            },
+            {
+              "pair": "B:K132.NZ <-> C:K132.NZ",
+              "dist_A": 4.443,
+              "type": "repulsive_++"
+            }
+          ],
+          "pdb_path": "C:\\Users\\realm\\.gemini\\antigravity\\scratch\\Honours_Ferritin_Pipeline\\pan_mucorales\\conspecific_assemblies\\Rmicr_3fold_II_II_II.pdb"
+        },
+        "I_I_II": {
+          "c3_bottleneck_radius_A": 0.71,
+          "c3_bottleneck_z_A": 51.4,
+          "interchain_clashes_lt_2.0A": 6,
+          "e129_min_interchain_pairs": [
+            {
+              "pair": "A:E129.OE2 <-> B:E129.OE2",
+              "dist_A": 4.173,
+              "type": "repulsive_--"
+            },
+            {
+              "pair": "B:E129.OE1 <-> C:K132.NZ",
+              "dist_A": 4.367,
+              "type": "attractive_+-"
+            },
+            {
+              "pair": "B:E129.OE2 <-> C:K132.NZ",
+              "dist_A": 4.682,
+              "type": "attractive_+-"
+            },
+            {
+              "pair": "A:E129.OE1 <-> B:E129.OE2",
+              "dist_A": 5.179,
+              "type": "repulsive_--"
+            },
+            {
+              "pair": "A:E129.OE2 <-> C:K132.NZ",
+              "dist_A": 5.408,
+              "type": "attractive_+-"
+            },
+            {
+              "pair": "A:E129.OE2 <-> B:E129.OE1",
+              "dist_A": 5.638,
+              "type": "repulsive_--"
+            }
+          ],
+          "pdb_path": "C:\\Users\\realm\\.gemini\\antigravity\\scratch\\Honours_Ferritin_Pipeline\\pan_mucorales\\conspecific_assemblies\\Rmicr_3fold_I_I_II.pdb"
+        },
+        "I_II_II": {
+          "c3_bottleneck_radius_A": 0.71,
+          "c3_bottleneck_z_A": 51.4,
+          "interchain_clashes_lt_2.0A": 7,
+          "e129_min_interchain_pairs": [
+            {
+              "pair": "A:E129.OE1 <-> B:K132.NZ",
+              "dist_A": 4.367,
+              "type": "attractive_+-"
+            },
+            {
+              "pair": "B:K132.NZ <-> C:K132.NZ",
+              "dist_A": 4.443,
+              "type": "repulsive_++"
+            },
+            {
+              "pair": "A:E129.OE2 <-> B:K132.NZ",
+              "dist_A": 4.682,
+              "type": "attractive_+-"
+            },
+            {
+              "pair": "A:E129.OE2 <-> C:K132.NZ",
+              "dist_A": 5.408,
+              "type": "attractive_+-"
+            },
+            {
+              "pair": "A:E129.OE1 <-> C:K132.NZ",
+              "dist_A": 5.858,
+              "type": "attractive_+-"
+            }
+          ],
+          "pdb_path": "C:\\Users\\realm\\.gemini\\antigravity\\scratch\\Honours_Ferritin_Pipeline\\pan_mucorales\\conspecific_assemblies\\Rmicr_3fold_I_II_II.pdb"
+        }
+      }
+    },
+    "Mcirc": {
+      "name": "Mucor circinelloides 1006PhL",
+      "monomers": {
+        "I": {
+          "accession": "S2KFA4",
+          "full_len": 183,
+          "core_resi_range": [
+            1,
+            169
+          ],
+          "core_len": 169,
+          "core_mean_plddt": 97.66,
+          "rmsd_to_4ZJK_CA_A": 0.623,
+          "n_superposed_CA": 153,
+          "sites_mapped": {
+            "R52": "R52",
+            "D67": "D67",
+            "E23": "E23",
+            "E58": "E58",
+            "H61": "H61",
+            "E102": "E102",
+            "V105": "V105",
+            "D117": "D117",
+            "D126": "D126",
+            "E129": "E129",
+            "Q136": "Q136"
+          },
+          "intrabundle_Q136_staple": {
+            "Q136_site": "Q136",
+            "E58_site": "E58",
+            "E102_site": "E102",
+            "to_E58": {
+              "dist_A": 4.787,
+              "atoms": "OE1-OE1"
+            },
+            "to_E102": {
+              "dist_A": 2.746,
+              "atoms": "NE2-OE2"
+            }
+          }
+        },
+        "II": {
+          "accession": "S2J7C4",
+          "full_len": 174,
+          "core_resi_range": [
+            4,
+            173
+          ],
+          "core_len": 170,
+          "core_mean_plddt": 94.99,
+          "rmsd_to_4ZJK_CA_A": 1.144,
+          "n_superposed_CA": 150,
+          "sites_mapped": {
+            "R52": "H51",
+            "D67": "D66",
+            "E23": "Y26",
+            "E58": "E57",
+            "H61": "M60",
+            "E102": "E101",
+            "V105": "V104",
+            "D117": "I116",
+            "D126": "H125",
+            "E129": "K128",
+            "Q136": "K135"
+          },
+          "intrabundle_Q136_staple": {
+            "Q136_site": "K135",
+            "E58_site": "E57",
+            "E102_site": "E101",
+            "to_E58": {
+              "dist_A": 2.646,
+              "atoms": "NZ-OE1"
+            },
+            "to_E102": {
+              "dist_A": 2.785,
+              "atoms": "NZ-OE2"
+            }
+          }
+        }
+      },
+      "dimers": {
+        "I_I": {
+          "heavy_atom_pairs_le_4A": 186,
+          "residue_pairs_le_4A": 48,
+          "residues_A": 26,
+          "residues_B": 26,
+          "contacts_lt_2.5A": 26,
+          "severe_clashes_lt_2.0A": 4,
+          "min_heavy_dist_A": 1.613,
+          "clashes_lt_2.0A_list": [
+            "A:ARG52.NH1-B:GLN63.CG=1.95A",
+            "A:ARG52.NH1-B:GLN63.CD=1.61A",
+            "A:GLN63.CG-B:ARG52.NH1=1.95A",
+            "A:GLN63.CD-B:ARG52.NH1=1.61A"
+          ],
+          "salt_bridges_le_5.5A": [
+            {
+              "pair": "A:ARG52.NH2 <-> B:ASP67.OD1",
+              "A_res": "ARG52",
+              "B_res": "ASP67",
+              "dist_A": 3.338
+            },
+            {
+              "pair": "A:ASP67.OD1 <-> B:ARG52.NH2",
+              "A_res": "ASP67",
+              "B_res": "ARG52",
+              "dist_A": 3.338
+            },
+            {
+              "pair": "A:ARG75.NH2 <-> B:ASP87.OD2",
+              "A_res": "ARG75",
+              "B_res": "ASP87",
+              "dist_A": 3.806
+            },
+            {
+              "pair": "A:ASP87.OD2 <-> B:ARG75.NH2",
+              "A_res": "ASP87",
+              "B_res": "ARG75",
+              "dist_A": 3.806
+            }
+          ],
+          "same_charge_repulsions_le_5.5A": [
+            {
+              "pair": "A:ARG59.NE <-> B:ARG59.NH1",
+              "dist_A": 2.102
+            },
+            {
+              "pair": "A:GLU48.OE1 <-> B:ASP67.OD1",
+              "dist_A": 5.08
+            },
+            {
+              "pair": "A:ASP67.OD1 <-> B:GLU48.OE1",
+              "dist_A": 5.08
+            }
+          ],
+          "pdb_path": "C:\\Users\\realm\\.gemini\\antigravity\\scratch\\Honours_Ferritin_Pipeline\\pan_mucorales\\conspecific_assemblies\\Mcirc_dimer_I_I.pdb"
+        },
+        "II_II": {
+          "heavy_atom_pairs_le_4A": 54,
+          "residue_pairs_le_4A": 17,
+          "residues_A": 12,
+          "residues_B": 12,
+          "contacts_lt_2.5A": 6,
+          "severe_clashes_lt_2.0A": 2,
+          "min_heavy_dist_A": 1.928,
+          "clashes_lt_2.0A_list": [
+            "A:ASN41.ND2-B:ILE69.CG2=1.93A",
+            "A:ILE69.CG2-B:ASN41.ND2=1.93A"
+          ],
+          "salt_bridges_le_5.5A": [],
+          "same_charge_repulsions_le_5.5A": [],
+          "pdb_path": "C:\\Users\\realm\\.gemini\\antigravity\\scratch\\Honours_Ferritin_Pipeline\\pan_mucorales\\conspecific_assemblies\\Mcirc_dimer_II_II.pdb"
+        },
+        "I_II": {
+          "heavy_atom_pairs_le_4A": 110,
+          "residue_pairs_le_4A": 27,
+          "residues_A": 17,
+          "residues_B": 15,
+          "contacts_lt_2.5A": 12,
+          "severe_clashes_lt_2.0A": 6,
+          "min_heavy_dist_A": 1.72,
+          "clashes_lt_2.0A_list": [
+            "A:GLN38.OE1-B:ASP66.OD1=1.93A",
+            "A:ARG52.NH1-B:GLN62.CG=1.95A",
+            "A:ARG52.NH1-B:GLN62.CD=1.91A",
+            "A:ARG59.NH1-B:GLN30.NE2=1.90A",
+            "A:LEU78.O-B:GLN82.CD=1.75A",
+            "A:LEU78.O-B:GLN82.NE2=1.72A"
+          ],
+          "salt_bridges_le_5.5A": [
+            {
+              "pair": "A:ARG52.NH2 <-> B:ASP66.OD1",
+              "A_res": "ARG52",
+              "B_res": "ASP66",
+              "dist_A": 2.872
+            },
+            {
+              "pair": "A:ARG59.NH2 <-> B:GLU55.OE1",
+              "A_res": "ARG59",
+              "B_res": "GLU55",
+              "dist_A": 5.134
+            }
+          ],
+          "same_charge_repulsions_le_5.5A": [
+            {
+              "pair": "A:GLU48.OE1 <-> B:ASP66.OD1",
+              "dist_A": 4.821
+            }
+          ],
+          "pdb_path": "C:\\Users\\realm\\.gemini\\antigravity\\scratch\\Honours_Ferritin_Pipeline\\pan_mucorales\\conspecific_assemblies\\Mcirc_dimer_I_II.pdb"
+        }
+      },
+      "trimers": {
+        "I_I_I": {
+          "c3_bottleneck_radius_A": 0.89,
+          "c3_bottleneck_z_A": 51.6,
+          "interchain_clashes_lt_2.0A": 3,
+          "e129_min_interchain_pairs": [
+            {
+              "pair": "A:E129.OE2 <-> B:E129.OE2",
+              "dist_A": 4.488,
+              "type": "repulsive_--"
+            },
+            {
+              "pair": "A:E129.OE2 <-> C:E129.OE2",
+              "dist_A": 4.488,
+              "type": "repulsive_--"
+            },
+            {
+              "pair": "B:E129.OE2 <-> C:E129.OE2",
+              "dist_A": 4.488,
+              "type": "repulsive_--"
+            },
+            {
+              "pair": "A:E129.OE1 <-> B:E129.OE2",
+              "dist_A": 5.255,
+              "type": "repulsive_--"
+            },
+            {
+              "pair": "A:E129.OE2 <-> C:E129.OE1",
+              "dist_A": 5.255,
+              "type": "repulsive_--"
+            },
+            {
+              "pair": "B:E129.OE1 <-> C:E129.OE2",
+              "dist_A": 5.255,
+              "type": "repulsive_--"
+            }
+          ],
+          "pdb_path": "C:\\Users\\realm\\.gemini\\antigravity\\scratch\\Honours_Ferritin_Pipeline\\pan_mucorales\\conspecific_assemblies\\Mcirc_3fold_I_I_I.pdb"
+        },
+        "II_II_II": {
+          "c3_bottleneck_radius_A": -0.67,
+          "c3_bottleneck_z_A": 56.0,
+          "interchain_clashes_lt_2.0A": 24,
+          "e129_min_interchain_pairs": [
+            {
+              "pair": "A:K128.NZ <-> B:K128.NZ",
+              "dist_A": 4.566,
+              "type": "repulsive_++"
+            },
+            {
+              "pair": "A:K128.NZ <-> C:K128.NZ",
+              "dist_A": 4.566,
+              "type": "repulsive_++"
+            },
+            {
+              "pair": "B:K128.NZ <-> C:K128.NZ",
+              "dist_A": 4.566,
+              "type": "repulsive_++"
+            }
+          ],
+          "pdb_path": "C:\\Users\\realm\\.gemini\\antigravity\\scratch\\Honours_Ferritin_Pipeline\\pan_mucorales\\conspecific_assemblies\\Mcirc_3fold_II_II_II.pdb"
+        },
+        "I_I_II": {
+          "c3_bottleneck_radius_A": -0.67,
+          "c3_bottleneck_z_A": 56.0,
+          "interchain_clashes_lt_2.0A": 1,
+          "e129_min_interchain_pairs": [
+            {
+              "pair": "B:E129.OE1 <-> C:K128.NZ",
+              "dist_A": 3.829,
+              "type": "attractive_+-"
+            },
+            {
+              "pair": "B:E129.OE2 <-> C:K128.NZ",
+              "dist_A": 3.998,
+              "type": "attractive_+-"
+            },
+            {
+              "pair": "A:E129.OE2 <-> B:E129.OE2",
+              "dist_A": 4.488,
+              "type": "repulsive_--"
+            },
+            {
+              "pair": "A:E129.OE1 <-> B:E129.OE2",
+              "dist_A": 5.255,
+              "type": "repulsive_--"
+            },
+            {
+              "pair": "A:E129.OE2 <-> C:K128.NZ",
+              "dist_A": 5.305,
+              "type": "attractive_+-"
+            },
+            {
+              "pair": "A:E129.OE2 <-> B:E129.OE1",
+              "dist_A": 5.918,
+              "type": "repulsive_--"
+            }
+          ],
+          "pdb_path": "C:\\Users\\realm\\.gemini\\antigravity\\scratch\\Honours_Ferritin_Pipeline\\pan_mucorales\\conspecific_assemblies\\Mcirc_3fold_I_I_II.pdb"
+        },
+        "I_II_II": {
+          "c3_bottleneck_radius_A": -0.67,
+          "c3_bottleneck_z_A": 56.0,
+          "interchain_clashes_lt_2.0A": 8,
+          "e129_min_interchain_pairs": [
+            {
+              "pair": "A:E129.OE1 <-> B:K128.NZ",
+              "dist_A": 3.829,
+              "type": "attractive_+-"
+            },
+            {
+              "pair": "A:E129.OE2 <-> B:K128.NZ",
+              "dist_A": 3.998,
+              "type": "attractive_+-"
+            },
+            {
+              "pair": "B:K128.NZ <-> C:K128.NZ",
+              "dist_A": 4.566,
+              "type": "repulsive_++"
+            },
+            {
+              "pair": "A:E129.OE2 <-> C:K128.NZ",
+              "dist_A": 5.305,
+              "type": "attractive_+-"
+            },
+            {
+              "pair": "A:E129.OE1 <-> C:K128.NZ",
+              "dist_A": 6.092,
+              "type": "attractive_+-"
+            }
+          ],
+          "pdb_path": "C:\\Users\\realm\\.gemini\\antigravity\\scratch\\Honours_Ferritin_Pipeline\\pan_mucorales\\conspecific_assemblies\\Mcirc_3fold_I_II_II.pdb"
+        }
+      }
+    },
+    "Lcory": {
+      "name": "Lichtheimia corymbifera FSU9682",
+      "monomers": {
+        "I": {
+          "accession": "A0A068SE08",
+          "full_len": 179,
+          "core_resi_range": [
+            1,
+            169
+          ],
+          "core_len": 169,
+          "core_mean_plddt": 97.47,
+          "rmsd_to_4ZJK_CA_A": 0.615,
+          "n_superposed_CA": 153,
+          "sites_mapped": {
+            "R52": "R52",
+            "D67": "D67",
+            "E23": "E23",
+            "E58": "E58",
+            "H61": "H61",
+            "E102": "E102",
+            "V105": "V105",
+            "D117": "D117",
+            "D126": "D126",
+            "E129": "E129",
+            "Q136": "Q136"
+          },
+          "intrabundle_Q136_staple": {
+            "Q136_site": "Q136",
+            "E58_site": "E58",
+            "E102_site": "E102",
+            "to_E58": {
+              "dist_A": 4.672,
+              "atoms": "OE1-OE1"
+            },
+            "to_E102": {
+              "dist_A": 2.747,
+              "atoms": "NE2-OE2"
+            }
+          }
+        },
+        "II": {
+          "accession": "A0A068S5M1",
+          "full_len": 181,
+          "core_resi_range": [
+            3,
+            177
+          ],
+          "core_len": 175,
+          "core_mean_plddt": 96.29,
+          "rmsd_to_4ZJK_CA_A": 1.342,
+          "n_superposed_CA": 154,
+          "sites_mapped": {
+            "R52": "L55",
+            "D67": "D70",
+            "E23": "D26",
+            "E58": "E61",
+            "H61": "R64",
+            "E102": "E105",
+            "V105": "V108",
+            "D117": "I120",
+            "D126": "H129",
+            "E129": "K132",
+            "Q136": "R139"
+          },
+          "intrabundle_Q136_staple": {
+            "Q136_site": "R139",
+            "E58_site": "E61",
+            "E102_site": "E105",
+            "to_E58": {
+              "dist_A": 2.697,
+              "atoms": "NH2-OE1"
+            },
+            "to_E102": {
+              "dist_A": 2.795,
+              "atoms": "NH1-OE2"
+            }
+          }
+        }
+      },
+      "dimers": {
+        "I_I": {
+          "heavy_atom_pairs_le_4A": 154,
+          "residue_pairs_le_4A": 41,
+          "residues_A": 22,
+          "residues_B": 22,
+          "contacts_lt_2.5A": 13,
+          "severe_clashes_lt_2.0A": 6,
+          "min_heavy_dist_A": 1.311,
+          "clashes_lt_2.0A_list": [
+            "A:ARG59.CD-B:ARG59.NH1=1.31A",
+            "A:ARG59.NE-B:ARG59.NH1=1.97A",
+            "A:ARG59.NE-B:ARG59.CZ=1.92A",
+            "A:ARG59.NH1-B:ARG59.CD=1.31A",
+            "A:ARG59.NH1-B:ARG59.NE=1.97A",
+            "A:ARG59.CZ-B:ARG59.NE=1.92A"
+          ],
+          "salt_bridges_le_5.5A": [
+            {
+              "pair": "A:ARG52.NH2 <-> B:ASP67.OD1",
+              "A_res": "ARG52",
+              "B_res": "ASP67",
+              "dist_A": 3.307
+            },
+            {
+              "pair": "A:ASP67.OD1 <-> B:ARG52.NH2",
+              "A_res": "ASP67",
+              "B_res": "ARG52",
+              "dist_A": 3.307
+            },
+            {
+              "pair": "A:LYS75.NZ <-> B:ASP87.OD2",
+              "A_res": "LYS75",
+              "B_res": "ASP87",
+              "dist_A": 4.705
+            },
+            {
+              "pair": "A:ASP87.OD2 <-> B:LYS75.NZ",
+              "A_res": "ASP87",
+              "B_res": "LYS75",
+              "dist_A": 4.705
+            }
+          ],
+          "same_charge_repulsions_le_5.5A": [
+            {
+              "pair": "A:ARG59.NE <-> B:ARG59.NH1",
+              "dist_A": 1.972
+            },
+            {
+              "pair": "A:GLU48.OE1 <-> B:ASP67.OD1",
+              "dist_A": 5.452
+            },
+            {
+              "pair": "A:ASP67.OD1 <-> B:GLU48.OE1",
+              "dist_A": 5.452
+            }
+          ],
+          "pdb_path": "C:\\Users\\realm\\.gemini\\antigravity\\scratch\\Honours_Ferritin_Pipeline\\pan_mucorales\\conspecific_assemblies\\Lcory_dimer_I_I.pdb"
+        },
+        "II_II": {
+          "heavy_atom_pairs_le_4A": 336,
+          "residue_pairs_le_4A": 41,
+          "residues_A": 22,
+          "residues_B": 22,
+          "contacts_lt_2.5A": 28,
+          "severe_clashes_lt_2.0A": 14,
+          "min_heavy_dist_A": 0.972,
+          "clashes_lt_2.0A_list": [
+            "A:ALA38.O-B:GLU73.OE1=1.79A",
+            "A:GLU73.OE1-B:ALA38.O=1.79A",
+            "A:ILE81.O-B:GLN86.CG=1.91A",
+            "A:ASP83.CG-B:GLN86.N=1.84A",
+            "A:ASP83.OD1-B:PRO85.CA=1.91A",
+            "A:ASP83.OD1-B:PRO85.C=1.49A",
+            "A:ASP83.OD1-B:GLN86.N=0.97A",
+            "A:VAL84.N-B:VAL84.O=1.90A",
+            "A:VAL84.O-B:VAL84.N=1.90A",
+            "A:PRO85.CA-B:ASP83.OD1=1.91A"
+          ],
+          "salt_bridges_le_5.5A": [],
+          "same_charge_repulsions_le_5.5A": [
+            {
+              "pair": "A:GLU51.OE1 <-> B:ASP70.OD1",
+              "dist_A": 4.154
+            },
+            {
+              "pair": "A:ASP70.OD1 <-> B:GLU51.OE1",
+              "dist_A": 4.154
+            },
+            {
+              "pair": "A:GLU51.OE1 <-> B:GLU73.OE2",
+              "dist_A": 4.776
+            },
+            {
+              "pair": "A:GLU73.OE2 <-> B:GLU51.OE1",
+              "dist_A": 4.776
+            }
+          ],
+          "pdb_path": "C:\\Users\\realm\\.gemini\\antigravity\\scratch\\Honours_Ferritin_Pipeline\\pan_mucorales\\conspecific_assemblies\\Lcory_dimer_II_II.pdb"
+        },
+        "I_II": {
+          "heavy_atom_pairs_le_4A": 237,
+          "residue_pairs_le_4A": 47,
+          "residues_A": 27,
+          "residues_B": 25,
+          "contacts_lt_2.5A": 17,
+          "severe_clashes_lt_2.0A": 5,
+          "min_heavy_dist_A": 0.968,
+          "clashes_lt_2.0A_list": [
+            "A:LEU78.O-B:GLN86.CG=1.46A",
+            "A:LEU78.O-B:GLN86.CD=1.93A",
+            "A:LEU78.O-B:GLN86.NE2=1.94A",
+            "A:GLN82.C-B:ASP83.OD1=1.89A",
+            "A:ALA83.N-B:ASP83.OD1=0.97A"
+          ],
+          "salt_bridges_le_5.5A": [
+            {
+              "pair": "A:LYS75.NZ <-> B:GLU90.OE1",
+              "A_res": "LYS75",
+              "B_res": "GLU90",
+              "dist_A": 2.392
+            },
+            {
+              "pair": "A:ARG52.NH2 <-> B:ASP70.OD1",
+              "A_res": "ARG52",
+              "B_res": "ASP70",
+              "dist_A": 3.5
+            }
+          ],
+          "same_charge_repulsions_le_5.5A": [
+            {
+              "pair": "A:ASP67.OD1 <-> B:GLU51.OE1",
+              "dist_A": 3.954
+            },
+            {
+              "pair": "A:LYS75.NZ <-> B:ARG42.NH1",
+              "dist_A": 4.709
+            }
+          ],
+          "pdb_path": "C:\\Users\\realm\\.gemini\\antigravity\\scratch\\Honours_Ferritin_Pipeline\\pan_mucorales\\conspecific_assemblies\\Lcory_dimer_I_II.pdb"
+        }
+      },
+      "trimers": {
+        "I_I_I": {
+          "c3_bottleneck_radius_A": 0.41,
+          "c3_bottleneck_z_A": 45.7,
+          "interchain_clashes_lt_2.0A": 3,
+          "e129_min_interchain_pairs": [
+            {
+              "pair": "A:E129.OE2 <-> B:E129.OE2",
+              "dist_A": 4.307,
+              "type": "repulsive_--"
+            },
+            {
+              "pair": "A:E129.OE2 <-> C:E129.OE2",
+              "dist_A": 4.307,
+              "type": "repulsive_--"
+            },
+            {
+              "pair": "B:E129.OE2 <-> C:E129.OE2",
+              "dist_A": 4.307,
+              "type": "repulsive_--"
+            },
+            {
+              "pair": "A:E129.OE1 <-> B:E129.OE2",
+              "dist_A": 5.314,
+              "type": "repulsive_--"
+            },
+            {
+              "pair": "A:E129.OE2 <-> C:E129.OE1",
+              "dist_A": 5.314,
+              "type": "repulsive_--"
+            },
+            {
+              "pair": "B:E129.OE1 <-> C:E129.OE2",
+              "dist_A": 5.314,
+              "type": "repulsive_--"
+            }
+          ],
+          "pdb_path": "C:\\Users\\realm\\.gemini\\antigravity\\scratch\\Honours_Ferritin_Pipeline\\pan_mucorales\\conspecific_assemblies\\Lcory_3fold_I_I_I.pdb"
+        },
+        "II_II_II": {
+          "c3_bottleneck_radius_A": -0.29,
+          "c3_bottleneck_z_A": 56.0,
+          "interchain_clashes_lt_2.0A": 84,
+          "e129_min_interchain_pairs": [
+            {
+              "pair": "A:K132.NZ <-> B:K132.NZ",
+              "dist_A": 6.778,
+              "type": "repulsive_++"
+            },
+            {
+              "pair": "A:K132.NZ <-> C:K132.NZ",
+              "dist_A": 6.778,
+              "type": "repulsive_++"
+            },
+            {
+              "pair": "B:K132.NZ <-> C:K132.NZ",
+              "dist_A": 6.778,
+              "type": "repulsive_++"
+            }
+          ],
+          "pdb_path": "C:\\Users\\realm\\.gemini\\antigravity\\scratch\\Honours_Ferritin_Pipeline\\pan_mucorales\\conspecific_assemblies\\Lcory_3fold_II_II_II.pdb"
+        },
+        "I_I_II": {
+          "c3_bottleneck_radius_A": -0.29,
+          "c3_bottleneck_z_A": 56.0,
+          "interchain_clashes_lt_2.0A": 31,
+          "e129_min_interchain_pairs": [
+            {
+              "pair": "B:E129.OE2 <-> C:K132.NZ",
+              "dist_A": 3.597,
+              "type": "attractive_+-"
+            },
+            {
+              "pair": "A:E129.OE2 <-> B:E129.OE2",
+              "dist_A": 4.307,
+              "type": "repulsive_--"
+            },
+            {
+              "pair": "B:E129.OE1 <-> C:K132.NZ",
+              "dist_A": 4.644,
+              "type": "attractive_+-"
+            },
+            {
+              "pair": "A:E129.OE1 <-> B:E129.OE2",
+              "dist_A": 5.314,
+              "type": "repulsive_--"
+            },
+            {
+              "pair": "A:E129.OE2 <-> B:E129.OE1",
+              "dist_A": 5.713,
+              "type": "repulsive_--"
+            },
+            {
+              "pair": "A:E129.OE1 <-> B:E129.OE1",
+              "dist_A": 6.005,
+              "type": "repulsive_--"
+            }
+          ],
+          "pdb_path": "C:\\Users\\realm\\.gemini\\antigravity\\scratch\\Honours_Ferritin_Pipeline\\pan_mucorales\\conspecific_assemblies\\Lcory_3fold_I_I_II.pdb"
+        },
+        "I_II_II": {
+          "c3_bottleneck_radius_A": -0.29,
+          "c3_bottleneck_z_A": 56.0,
+          "interchain_clashes_lt_2.0A": 58,
+          "e129_min_interchain_pairs": [
+            {
+              "pair": "A:E129.OE2 <-> B:K132.NZ",
+              "dist_A": 3.597,
+              "type": "attractive_+-"
+            },
+            {
+              "pair": "A:E129.OE1 <-> B:K132.NZ",
+              "dist_A": 4.644,
+              "type": "attractive_+-"
+            },
+            {
+              "pair": "A:E129.OE2 <-> C:K132.NZ",
+              "dist_A": 6.621,
+              "type": "attractive_+-"
+            },
+            {
+              "pair": "B:K132.NZ <-> C:K132.NZ",
+              "dist_A": 6.778,
+              "type": "repulsive_++"
+            },
+            {
+              "pair": "A:E129.OE1 <-> C:K132.NZ",
+              "dist_A": 8.182,
+              "type": "attractive_+-"
+            }
+          ],
+          "pdb_path": "C:\\Users\\realm\\.gemini\\antigravity\\scratch\\Honours_Ferritin_Pipeline\\pan_mucorales\\conspecific_assemblies\\Lcory_3fold_I_II_II.pdb"
+        }
+      }
+    },
+    "Srace": {
+      "name": "Syncephalastrum racemosum",
+      "monomers": {
+        "I": {
+          "accession": "A0A1X2HDK2",
+          "full_len": 182,
+          "core_resi_range": [
+            1,
+            168
+          ],
+          "core_len": 168,
+          "core_mean_plddt": 97.59,
+          "rmsd_to_4ZJK_CA_A": 0.61,
+          "n_superposed_CA": 153,
+          "sites_mapped": {
+            "R52": "R52",
+            "D67": "D67",
+            "E23": "E23",
+            "E58": "E58",
+            "H61": "H61",
+            "E102": "E102",
+            "V105": "V105",
+            "D117": "D117",
+            "D126": "D126",
+            "E129": "E129",
+            "Q136": "Q136"
+          },
+          "intrabundle_Q136_staple": {
+            "Q136_site": "Q136",
+            "E58_site": "E58",
+            "E102_site": "E102",
+            "to_E58": {
+              "dist_A": 4.953,
+              "atoms": "OE1-OE2"
+            },
+            "to_E102": {
+              "dist_A": 2.733,
+              "atoms": "NE2-OE2"
+            }
+          }
+        },
+        "II": {
+          "accession": "A0A1X2HJA9",
+          "full_len": 181,
+          "core_resi_range": [
+            3,
+            173
+          ],
+          "core_len": 171,
+          "core_mean_plddt": 95.25,
+          "rmsd_to_4ZJK_CA_A": 0.877,
+          "n_superposed_CA": 153,
+          "sites_mapped": {
+            "R52": "L55",
+            "D67": "D70",
+            "E23": "E26",
+            "E58": "E61",
+            "H61": "R64",
+            "E102": "E105",
+            "V105": "V108",
+            "D117": "A120",
+            "D126": "H129",
+            "E129": "K132",
+            "Q136": "R139"
+          },
+          "intrabundle_Q136_staple": {
+            "Q136_site": "R139",
+            "E58_site": "E61",
+            "E102_site": "E105",
+            "to_E58": {
+              "dist_A": 2.716,
+              "atoms": "NH1-OE1"
+            },
+            "to_E102": {
+              "dist_A": 2.72,
+              "atoms": "NH1-OE2"
+            }
+          }
+        }
+      },
+      "dimers": {
+        "I_I": {
+          "heavy_atom_pairs_le_4A": 123,
+          "residue_pairs_le_4A": 36,
+          "residues_A": 21,
+          "residues_B": 21,
+          "contacts_lt_2.5A": 16,
+          "severe_clashes_lt_2.0A": 4,
+          "min_heavy_dist_A": 0.918,
+          "clashes_lt_2.0A_list": [
+            "A:ARG59.CD-B:ARG59.NH1=0.92A",
+            "A:ARG59.NE-B:ARG59.NH1=1.66A",
+            "A:ARG59.NH1-B:ARG59.CD=0.92A",
+            "A:ARG59.NH1-B:ARG59.NE=1.66A"
+          ],
+          "salt_bridges_le_5.5A": [
+            {
+              "pair": "A:ARG52.NH1 <-> B:ASP67.OD2",
+              "A_res": "ARG52",
+              "B_res": "ASP67",
+              "dist_A": 4.881
+            },
+            {
+              "pair": "A:ASP67.OD2 <-> B:ARG52.NH1",
+              "A_res": "ASP67",
+              "B_res": "ARG52",
+              "dist_A": 4.881
+            },
+            {
+              "pair": "A:LYS75.NZ <-> B:ASP87.OD2",
+              "A_res": "LYS75",
+              "B_res": "ASP87",
+              "dist_A": 5.011
+            },
+            {
+              "pair": "A:ASP87.OD2 <-> B:LYS75.NZ",
+              "A_res": "ASP87",
+              "B_res": "LYS75",
+              "dist_A": 5.011
+            }
+          ],
+          "same_charge_repulsions_le_5.5A": [
+            {
+              "pair": "A:ARG59.NE <-> B:ARG59.NH1",
+              "dist_A": 1.66
+            },
+            {
+              "pair": "A:GLU48.OE1 <-> B:ASP67.OD1",
+              "dist_A": 5.252
+            },
+            {
+              "pair": "A:ASP67.OD1 <-> B:GLU48.OE1",
+              "dist_A": 5.252
+            }
+          ],
+          "pdb_path": "C:\\Users\\realm\\.gemini\\antigravity\\scratch\\Honours_Ferritin_Pipeline\\pan_mucorales\\conspecific_assemblies\\Srace_dimer_I_I.pdb"
+        },
+        "II_II": {
+          "heavy_atom_pairs_le_4A": 170,
+          "residue_pairs_le_4A": 39,
+          "residues_A": 20,
+          "residues_B": 20,
+          "contacts_lt_2.5A": 13,
+          "severe_clashes_lt_2.0A": 2,
+          "min_heavy_dist_A": 1.97,
+          "clashes_lt_2.0A_list": [
+            "A:ILE81.O-B:GLN86.CG=1.97A",
+            "A:GLN86.CG-B:ILE81.O=1.97A"
+          ],
+          "salt_bridges_le_5.5A": [
+            {
+              "pair": "A:ASP44.OD2 <-> B:ARG78.NH2",
+              "A_res": "ASP44",
+              "B_res": "ARG78",
+              "dist_A": 2.953
+            },
+            {
+              "pair": "A:ARG78.NH2 <-> B:ASP44.OD2",
+              "A_res": "ARG78",
+              "B_res": "ASP44",
+              "dist_A": 2.953
+            },
+            {
+              "pair": "A:ARG78.NE <-> B:GLU90.OE1",
+              "A_res": "ARG78",
+              "B_res": "GLU90",
+              "dist_A": 4.656
+            },
+            {
+              "pair": "A:GLU90.OE1 <-> B:ARG78.NE",
+              "A_res": "GLU90",
+              "B_res": "ARG78",
+              "dist_A": 4.656
+            },
+            {
+              "pair": "A:ASP43.OD1 <-> B:ARG78.NH1",
+              "A_res": "ASP43",
+              "B_res": "ARG78",
+              "dist_A": 4.816
+            },
+            {
+              "pair": "A:ARG78.NH1 <-> B:ASP43.OD1",
+              "A_res": "ARG78",
+              "B_res": "ASP43",
+              "dist_A": 4.816
+            }
+          ],
+          "same_charge_repulsions_le_5.5A": [
+            {
+              "pair": "A:ARG78.NE <-> B:ARG42.NH2",
+              "dist_A": 2.441
+            },
+            {
+              "pair": "A:ARG42.NH2 <-> B:ARG78.NE",
+              "dist_A": 2.441
+            },
+            {
+              "pair": "A:GLU83.OE1 <-> B:GLU83.OE2",
+              "dist_A": 2.601
+            },
+            {
+              "pair": "A:GLU51.OE1 <-> B:ASP70.OD1",
+              "dist_A": 4.226
+            },
+            {
+              "pair": "A:ASP70.OD1 <-> B:GLU51.OE1",
+              "dist_A": 4.226
+            }
+          ],
+          "pdb_path": "C:\\Users\\realm\\.gemini\\antigravity\\scratch\\Honours_Ferritin_Pipeline\\pan_mucorales\\conspecific_assemblies\\Srace_dimer_II_II.pdb"
+        },
+        "I_II": {
+          "heavy_atom_pairs_le_4A": 139,
+          "residue_pairs_le_4A": 41,
+          "residues_A": 22,
+          "residues_B": 24,
+          "contacts_lt_2.5A": 10,
+          "severe_clashes_lt_2.0A": 1,
+          "min_heavy_dist_A": 1.889,
+          "clashes_lt_2.0A_list": [
+            "A:HIS39.NE2-B:ARG78.NH1=1.89A"
+          ],
+          "salt_bridges_le_5.5A": [
+            {
+              "pair": "A:LYS75.NZ <-> B:GLU90.OE1",
+              "A_res": "LYS75",
+              "B_res": "GLU90",
+              "dist_A": 2.688
+            },
+            {
+              "pair": "A:ARG52.NH1 <-> B:ASP70.OD2",
+              "A_res": "ARG52",
+              "B_res": "ASP70",
+              "dist_A": 4.74
+            }
+          ],
+          "same_charge_repulsions_le_5.5A": [
+            {
+              "pair": "A:ASP67.OD1 <-> B:GLU51.OE1",
+              "dist_A": 4.349
+            },
+            {
+              "pair": "A:LYS75.NZ <-> B:ARG42.NH1",
+              "dist_A": 5.115
+            },
+            {
+              "pair": "A:GLU48.OE1 <-> B:ASP70.OD1",
+              "dist_A": 5.153
+            }
+          ],
+          "pdb_path": "C:\\Users\\realm\\.gemini\\antigravity\\scratch\\Honours_Ferritin_Pipeline\\pan_mucorales\\conspecific_assemblies\\Srace_dimer_I_II.pdb"
+        }
+      },
+      "trimers": {
+        "I_I_I": {
+          "c3_bottleneck_radius_A": 0.81,
+          "c3_bottleneck_z_A": 51.6,
+          "interchain_clashes_lt_2.0A": 0,
+          "e129_min_interchain_pairs": [
+            {
+              "pair": "A:E129.OE2 <-> B:E129.OE2",
+              "dist_A": 4.35,
+              "type": "repulsive_--"
+            },
+            {
+              "pair": "A:E129.OE2 <-> C:E129.OE2",
+              "dist_A": 4.35,
+              "type": "repulsive_--"
+            },
+            {
+              "pair": "B:E129.OE2 <-> C:E129.OE2",
+              "dist_A": 4.35,
+              "type": "repulsive_--"
+            },
+            {
+              "pair": "A:E129.OE1 <-> B:E129.OE2",
+              "dist_A": 5.268,
+              "type": "repulsive_--"
+            },
+            {
+              "pair": "A:E129.OE2 <-> C:E129.OE1",
+              "dist_A": 5.268,
+              "type": "repulsive_--"
+            },
+            {
+              "pair": "B:E129.OE1 <-> C:E129.OE2",
+              "dist_A": 5.268,
+              "type": "repulsive_--"
+            }
+          ],
+          "pdb_path": "C:\\Users\\realm\\.gemini\\antigravity\\scratch\\Honours_Ferritin_Pipeline\\pan_mucorales\\conspecific_assemblies\\Srace_3fold_I_I_I.pdb"
+        },
+        "II_II_II": {
+          "c3_bottleneck_radius_A": 0.31,
+          "c3_bottleneck_z_A": 53.8,
+          "interchain_clashes_lt_2.0A": 0,
+          "e129_min_interchain_pairs": [
+            {
+              "pair": "A:K132.NZ <-> B:K132.NZ",
+              "dist_A": 3.474,
+              "type": "repulsive_++"
+            },
+            {
+              "pair": "A:K132.NZ <-> C:K132.NZ",
+              "dist_A": 3.474,
+              "type": "repulsive_++"
+            },
+            {
+              "pair": "B:K132.NZ <-> C:K132.NZ",
+              "dist_A": 3.474,
+              "type": "repulsive_++"
+            }
+          ],
+          "pdb_path": "C:\\Users\\realm\\.gemini\\antigravity\\scratch\\Honours_Ferritin_Pipeline\\pan_mucorales\\conspecific_assemblies\\Srace_3fold_II_II_II.pdb"
+        },
+        "I_I_II": {
+          "c3_bottleneck_radius_A": 0.31,
+          "c3_bottleneck_z_A": 53.8,
+          "interchain_clashes_lt_2.0A": 0,
+          "e129_min_interchain_pairs": [
+            {
+              "pair": "A:E129.OE2 <-> B:E129.OE2",
+              "dist_A": 4.35,
+              "type": "repulsive_--"
+            },
+            {
+              "pair": "A:E129.OE2 <-> C:K132.NZ",
+              "dist_A": 4.461,
+              "type": "attractive_+-"
+            },
+            {
+              "pair": "B:E129.OE2 <-> C:K132.NZ",
+              "dist_A": 4.572,
+              "type": "attractive_+-"
+            },
+            {
+              "pair": "B:E129.OE1 <-> C:K132.NZ",
+              "dist_A": 4.666,
+              "type": "attractive_+-"
+            },
+            {
+              "pair": "A:E129.OE1 <-> C:K132.NZ",
+              "dist_A": 5.031,
+              "type": "attractive_+-"
+            },
+            {
+              "pair": "A:E129.OE1 <-> B:E129.OE2",
+              "dist_A": 5.268,
+              "type": "repulsive_--"
+            }
+          ],
+          "pdb_path": "C:\\Users\\realm\\.gemini\\antigravity\\scratch\\Honours_Ferritin_Pipeline\\pan_mucorales\\conspecific_assemblies\\Srace_3fold_I_I_II.pdb"
+        },
+        "I_II_II": {
+          "c3_bottleneck_radius_A": 0.31,
+          "c3_bottleneck_z_A": 53.8,
+          "interchain_clashes_lt_2.0A": 0,
+          "e129_min_interchain_pairs": [
+            {
+              "pair": "B:K132.NZ <-> C:K132.NZ",
+              "dist_A": 3.474,
+              "type": "repulsive_++"
+            },
+            {
+              "pair": "A:E129.OE2 <-> C:K132.NZ",
+              "dist_A": 4.461,
+              "type": "attractive_+-"
+            },
+            {
+              "pair": "A:E129.OE2 <-> B:K132.NZ",
+              "dist_A": 4.572,
+              "type": "attractive_+-"
+            },
+            {
+              "pair": "A:E129.OE1 <-> B:K132.NZ",
+              "dist_A": 4.666,
+              "type": "attractive_+-"
+            },
+            {
+              "pair": "A:E129.OE1 <-> C:K132.NZ",
+              "dist_A": 5.031,
+              "type": "attractive_+-"
+            }
+          ],
+          "pdb_path": "C:\\Users\\realm\\.gemini\\antigravity\\scratch\\Honours_Ferritin_Pipeline\\pan_mucorales\\conspecific_assemblies\\Srace_3fold_I_II_II.pdb"
+        }
+      }
+    }
+  }
+}

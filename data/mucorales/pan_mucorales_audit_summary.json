@@ -1,0 +1,1358 @@
+{
+  "total_uniprot_raw": 66,
+  "total_canonical": 52,
+  "non_canonical_excluded": [
+    {
+      "accession": "A0A0B7NJS3",
+      "organism": "Parasitella parasitica",
+      "family": "Mucoraceae",
+      "length": 947,
+      "protein_name": "Ferritin-like diiron domain-containing protein",
+      "reason": "length_outside_130_260"
+    },
+    {
+      "accession": "A0A1C7N3X2",
+      "organism": "Choanephora cucurbitarum",
+      "family": "Choanephoraceae",
+      "length": 94,
+      "protein_name": "Ferritin",
+      "reason": "length_outside_130_260"
+    },
+    {
+      "accession": "A0A367ITE8",
+      "organism": "Rhizopus azygosporus",
+      "family": "Rhizopodaceae",
+      "length": 72,
+      "protein_name": "Ferritin",
+      "reason": "length_outside_130_260"
+    },
+    {
+      "accession": "A0A367K2Q1",
+      "organism": "Rhizopus stolonifer",
+      "family": "Rhizopodaceae",
+      "length": 89,
+      "protein_name": "Ferritin",
+      "reason": "length_outside_130_260"
+    },
+    {
+      "accession": "A0A8H7VTH1",
+      "organism": "Circinella minor",
+      "family": "Lichtheimiaceae",
+      "length": 112,
+      "protein_name": "Ferritin",
+      "reason": "length_outside_130_260"
+    },
+    {
+      "accession": "A0A9P6XRN8",
+      "organism": "Rhizopus delemar",
+      "family": "Rhizopodaceae",
+      "length": 72,
+      "protein_name": "DUF305 domain-containing protein",
+      "reason": "length_outside_130_260"
+    },
+    {
+      "accession": "A0A9P6YY52",
+      "organism": "Rhizopus delemar",
+      "family": "Rhizopodaceae",
+      "length": 523,
+      "protein_name": "Ferritin",
+      "reason": "length_outside_130_260"
+    },
+    {
+      "accession": "A0A9P6ZDH3",
+      "organism": "Rhizopus delemar",
+      "family": "Rhizopodaceae",
+      "length": 697,
+      "protein_name": "Ferritin",
+      "reason": "length_outside_130_260"
+    },
+    {
+      "accession": "A0A9P7BLS6",
+      "organism": "Rhizopus oryzae",
+      "family": "Rhizopodaceae",
+      "length": 92,
+      "protein_name": "Ferritin",
+      "reason": "length_outside_130_260"
+    },
+    {
+      "accession": "A0A9P7BWS6",
+      "organism": "Rhizopus oryzae",
+      "family": "Rhizopodaceae",
+      "length": 523,
+      "protein_name": "Ferritin",
+      "reason": "length_outside_130_260"
+    },
+    {
+      "accession": "A0A9P7C945",
+      "organism": "Rhizopus delemar",
+      "family": "Rhizopodaceae",
+      "length": 89,
+      "protein_name": "Ferritin-like domain-containing protein",
+      "reason": "length_outside_130_260"
+    },
+    {
+      "accession": "I1BVW8",
+      "organism": "Rhizopus delemar (strain RA 99-880 / ATCC MYA-4621 / FGSC 9543 / NRRL 43880)",
+      "family": "Rhizopodaceae",
+      "length": 299,
+      "protein_name": "Ferritin",
+      "reason": "length_outside_130_260"
+    },
+    {
+      "accession": "Q10985",
+      "organism": "Absidia spinosa",
+      "family": "Cunninghamellaceae",
+      "length": 40,
+      "protein_name": "Bacterioferritin heavy chain",
+      "reason": "length_outside_130_260"
+    },
+    {
+      "accession": "Q10986",
+      "organism": "Absidia spinosa",
+      "family": "Cunninghamellaceae",
+      "length": 33,
+      "protein_name": "Bacterioferritin light chain",
+      "reason": "length_outside_130_260"
+    }
+  ],
+  "clade_counts": {
+    "Clade_II": 17,
+    "Clade_I": 28,
+    "Atypical_Other": 4,
+    "Bacterial_FtnA_like": 1,
+    "Clade_II_variant": 2
+  },
+  "total_strains_with_ferritin": 28,
+  "paired_strains_count": 15,
+  "paired_genera": [
+    "Apophysomyces",
+    "Helicostylum",
+    "Lichtheimia",
+    "Mucor",
+    "Phascolomyces",
+    "Rhizopus",
+    "Syncephalastrum"
+  ],
+  "paired_families": [
+    "Lichtheimiaceae",
+    "Mucoraceae",
+    "Rhizopodaceae",
+    "Syncephalastraceae"
+  ],
+  "clade1_only_strains": [
+    {
+      "family": "Cunninghamellaceae",
+      "organism": "Absidia glauca",
+      "clade_I": [
+        "A0A163KNY9",
+        "A0A168Q177"
+      ],
+      "ftna": [],
+      "other": []
+    },
+    {
+      "family": "Cunninghamellaceae",
+      "organism": "Absidia repens",
+      "clade_I": [
+        "A0A1X2IS95",
+        "A0A1X2IXW4"
+      ],
+      "ftna": [],
+      "other": []
+    },
+    {
+      "family": "Lichtheimiaceae",
+      "organism": "Circinella minor",
+      "clade_I": [
+        "A0A8H7S0W0"
+      ],
+      "ftna": [],
+      "other": []
+    },
+    {
+      "family": "Cunninghamellaceae",
+      "organism": "Hesseltinella vesiculosa",
+      "clade_I": [
+        "A0A1X2GRE0"
+      ],
+      "ftna": [],
+      "other": []
+    },
+    {
+      "family": "Phycomycetaceae",
+      "organism": "Phycomyces blakesleeanus",
+      "clade_I": [
+        "A0ABR3AZK1"
+      ],
+      "ftna": [],
+      "other": [
+        "A0ABR3B3D5"
+      ]
+    },
+    {
+      "family": "Phycomycetaceae",
+      "organism": "Phycomyces blakesleeanus (strain ATCC 8743b / DSM 1359 / FGSC 10004 / NBRC 33097 / NRRL 1555)",
+      "clade_I": [
+        "A0A162U993"
+      ],
+      "ftna": [],
+      "other": [
+        "A0A167L318"
+      ]
+    },
+    {
+      "family": "Rhizopodaceae",
+      "organism": "Rhizopus delemar (strain RA 99-880 / ATCC MYA-4621 / FGSC 9543 / NRRL 43880)",
+      "clade_I": [
+        "I1C6F9",
+        "I1CM63"
+      ],
+      "ftna": [],
+      "other": []
+    },
+    {
+      "family": "Rhizopodaceae",
+      "organism": "Rhizopus oryzae",
+      "clade_I": [
+        "A0A9P6X6I7"
+      ],
+      "ftna": [],
+      "other": []
+    },
+    {
+      "family": "Rhizopodaceae",
+      "organism": "Rhizopus stolonifer",
+      "clade_I": [
+        "A0A367IU06"
+      ],
+      "ftna": [],
+      "other": []
+    }
+  ],
+  "clade2_only_strains": [
+    {
+      "family": "Choanephoraceae",
+      "organism": "Choanephora cucurbitarum",
+      "clade_II": [
+        "A0A1C7NAT4"
+      ]
+    },
+    {
+      "family": "Mucoraceae",
+      "organism": "Parasitella parasitica",
+      "clade_II": [
+        "A0A0B7N934"
+      ]
+    },
+    {
+      "family": "Rhizopodaceae",
+      "organism": "Rhizopus delemar",
+      "clade_II": [
+        "A0A9P6Y0L7",
+        "A0A9P7C7C7"
+      ]
+    }
+  ],
+  "motif_conservation": {
+    "Clade_I": {
+      "n": 28,
+      "sites": {
+        "E23": {
+          "E": 28
+        },
+        "R52": {
+          "R": 28
+        },
+        "E58": {
+          "E": 28
+        },
+        "H61": {
+          "H": 28
+        },
+        "D67": {
+          "D": 28
+        },
+        "E102": {
+          "E": 28
+        },
+        "V105": {
+          "V": 28
+        },
+        "D117": {
+          "D": 28
+        },
+        "C125": {
+          "C": 28
+        },
+        "D126": {
+          "D": 28
+        },
+        "E129": {
+          "E": 28
+        },
+        "Q136": {
+          "Q": 27,
+          "-": 1
+        }
+      }
+    },
+    "Clade_II": {
+      "n": 19,
+      "sites": {
+        "E23": {
+          "Y": 11,
+          "D": 3,
+          "E": 3,
+          "H": 1,
+          "P": 1
+        },
+        "R52": {
+          "H": 10,
+          "L": 5,
+          "R": 2,
+          "Q": 1,
+          "A": 1
+        },
+        "E58": {
+          "E": 15,
+          "N": 1,
+          "Q": 1,
+          "K": 1,
+          "A": 1
+        },
+        "H61": {
+          "M": 6,
+          "R": 5,
+          "L": 5,
+          "A": 1,
+          "H": 1,
+          "G": 1
+        },
+        "D67": {
+          "D": 17,
+          "R": 1,
+          "E": 1
+        },
+        "E102": {
+          "E": 17,
+          "S": 1,
+          "T": 1
+        },
+        "V105": {
+          "V": 16,
+          "I": 1,
+          "-": 1,
+          "G": 1
+        },
+        "D117": {
+          "I": 9,
+          "Y": 3,
+          "A": 3,
+          "L": 2,
+          "D": 2
+        },
+        "C125": {
+          "R": 9,
+          "K": 5,
+          "L": 2,
+          "E": 1,
+          "A": 1,
+          "-": 1
+        },
+        "D126": {
+          "H": 16,
+          "Q": 1,
+          "D": 1,
+          "-": 1
+        },
+        "E129": {
+          "K": 17,
+          "Q": 2
+        },
+        "Q136": {
+          "K": 12,
+          "R": 5,
+          "L": 1,
+          "P": 1
+        }
+      }
+    }
+  },
+  "c_tail_stats": {
+    "Clade_I": {
+      "len_mean": 16.32,
+      "len_range": [
+        0,
+        20
+      ],
+      "charge_mean": 0.68,
+      "charge_range": [
+        0,
+        2
+      ]
+    },
+    "Clade_II": {
+      "len_mean": 13.47,
+      "len_range": [
+        8,
+        69
+      ],
+      "charge_mean": -0.58,
+      "charge_range": [
+        -9,
+        1
+      ]
+    }
+  },
+  "paired_strains": [
+    {
+      "family": "Mucoraceae",
+      "genus": "Apophysomyces",
+      "species": "Apophysomyces ossiformis",
+      "organism": "Apophysomyces ossiformis",
+      "taxon_id": 679940,
+      "n_clade_I": 1,
+      "n_clade_II": 1,
+      "n_ftna_like": 1,
+      "clade_I_accs": [
+        "A0A8H7BQT7"
+      ],
+      "clade_I_orfs": [
+        "EC973_006718"
+      ],
+      "clade_I_refseq": [
+        ""
+      ],
+      "clade_I_lens": [
+        181
+      ],
+      "clade_II_accs": [
+        "A0A8H7EL92"
+      ],
+      "clade_II_orfs": [
+        "FER3HCH;EC973_004843"
+      ],
+      "clade_II_refseq": [
+        ""
+      ],
+      "clade_II_lens": [
+        178
+      ],
+      "pair_identity_pct": 43.8,
+      "clade_I_motifs": {
+        "E23": "E",
+        "R52": "R",
+        "E58": "E",
+        "H61": "H",
+        "D67": "D",
+        "E102": "E",
+        "V105": "V",
+        "D117": "D",
+        "C125": "C",
+        "D126": "D",
+        "E129": "E",
+        "Q136": "Q"
+      },
+      "clade_II_motifs": {
+        "E23": "E",
+        "R52": "L",
+        "E58": "Q",
+        "H61": "R",
+        "D67": "D",
+        "E102": "E",
+        "V105": "I",
+        "D117": "I",
+        "C125": "K",
+        "D126": "Q",
+        "E129": "K",
+        "Q136": "R"
+      }
+    },
+    {
+      "family": "Mucoraceae",
+      "genus": "Helicostylum",
+      "species": "Helicostylum pulchrum",
+      "organism": "Helicostylum pulchrum",
+      "taxon_id": 562976,
+      "n_clade_I": 1,
+      "n_clade_II": 1,
+      "n_ftna_like": 0,
+      "clade_I_accs": [
+        "A0ABP9Y3V0"
+      ],
+      "clade_I_orfs": [
+        "HPULCUR_007119"
+      ],
+      "clade_I_refseq": [
+        ""
+      ],
+      "clade_I_lens": [
+        182
+      ],
+      "clade_II_accs": [
+        "A0ABP9XYX0"
+      ],
+      "clade_II_orfs": [
+        "HPULCUR_005369"
+      ],
+      "clade_II_refseq": [
+        ""
+      ],
+      "clade_II_lens": [
+        178
+      ],
+      "pair_identity_pct": 47.2,
+      "clade_I_motifs": {
+        "E23": "E",
+        "R52": "R",
+        "E58": "E",
+        "H61": "H",
+        "D67": "D",
+        "E102": "E",
+        "V105": "V",
+        "D117": "D",
+        "C125": "C",
+        "D126": "D",
+        "E129": "E",
+        "Q136": "Q"
+      },
+      "clade_II_motifs": {
+        "E23": "Y",
+        "R52": "H",
+        "E58": "E",
+        "H61": "L",
+        "D67": "D",
+        "E102": "E",
+        "V105": "V",
+        "D117": "Y",
+        "C125": "R",
+        "D126": "H",
+        "E129": "K",
+        "Q136": "K"
+      }
+    },
+    {
+      "family": "Lichtheimiaceae",
+      "genus": "Lichtheimia",
+      "species": "Lichtheimia corymbifera",
+      "organism": "Lichtheimia corymbifera JMRC:FSU:9682",
+      "taxon_id": 1263082,
+      "n_clade_I": 1,
+      "n_clade_II": 1,
+      "n_ftna_like": 0,
+      "clade_I_accs": [
+        "A0A068SE08"
+      ],
+      "clade_I_orfs": [
+        "LCOR_11038.1"
+      ],
+      "clade_I_refseq": [
+        ""
+      ],
+      "clade_I_lens": [
+        179
+      ],
+      "clade_II_accs": [
+        "A0A068S5M1"
+      ],
+      "clade_II_orfs": [
+        "LCOR_08103.1"
+      ],
+      "clade_II_refseq": [
+        ""
+      ],
+      "clade_II_lens": [
+        181
+      ],
+      "pair_identity_pct": 41.9,
+      "clade_I_motifs": {
+        "E23": "E",
+        "R52": "R",
+        "E58": "E",
+        "H61": "H",
+        "D67": "D",
+        "E102": "E",
+        "V105": "V",
+        "D117": "D",
+        "C125": "C",
+        "D126": "D",
+        "E129": "E",
+        "Q136": "Q"
+      },
+      "clade_II_motifs": {
+        "E23": "D",
+        "R52": "L",
+        "E58": "E",
+        "H61": "R",
+        "D67": "D",
+        "E102": "E",
+        "V105": "V",
+        "D117": "I",
+        "C125": "K",
+        "D126": "H",
+        "E129": "K",
+        "Q136": "R"
+      }
+    },
+    {
+      "family": "Lichtheimiaceae",
+      "genus": "Lichtheimia",
+      "species": "Lichtheimia ornata",
+      "organism": "Lichtheimia ornata",
+      "taxon_id": 688661,
+      "n_clade_I": 1,
+      "n_clade_II": 1,
+      "n_ftna_like": 0,
+      "clade_I_accs": [
+        "A0AAD7XY72"
+      ],
+      "clade_I_orfs": [
+        "O0I10_010018"
+      ],
+      "clade_I_refseq": [
+        "XP_058339236.1"
+      ],
+      "clade_I_lens": [
+        179
+      ],
+      "clade_II_accs": [
+        "A0AAD7V9Q5"
+      ],
+      "clade_II_orfs": [
+        "O0I10_002776"
+      ],
+      "clade_II_refseq": [
+        "XP_058346423.1"
+      ],
+      "clade_II_lens": [
+        181
+      ],
+      "pair_identity_pct": 41.9,
+      "clade_I_motifs": {
+        "E23": "E",
+        "R52": "R",
+        "E58": "E",
+        "H61": "H",
+        "D67": "D",
+        "E102": "E",
+        "V105": "V",
+        "D117": "D",
+        "C125": "C",
+        "D126": "D",
+        "E129": "E",
+        "Q136": "Q"
+      },
+      "clade_II_motifs": {
+        "E23": "D",
+        "R52": "L",
+        "E58": "E",
+        "H61": "R",
+        "D67": "D",
+        "E102": "E",
+        "V105": "V",
+        "D117": "I",
+        "C125": "K",
+        "D126": "H",
+        "E129": "K",
+        "Q136": "R"
+      }
+    },
+    {
+      "family": "Mucoraceae",
+      "genus": "Mucor",
+      "species": "Mucor ambiguus",
+      "organism": "Mucor ambiguus",
+      "taxon_id": 91626,
+      "n_clade_I": 1,
+      "n_clade_II": 1,
+      "n_ftna_like": 0,
+      "clade_I_accs": [
+        "A0A0C9M448"
+      ],
+      "clade_I_orfs": [
+        "MAM1_0051d03377"
+      ],
+      "clade_I_refseq": [
+        ""
+      ],
+      "clade_I_lens": [
+        183
+      ],
+      "clade_II_accs": [
+        "A0A0C9MD09"
+      ],
+      "clade_II_orfs": [
+        "MAM1_0002c00195"
+      ],
+      "clade_II_refseq": [
+        ""
+      ],
+      "clade_II_lens": [
+        178
+      ],
+      "pair_identity_pct": 45.5,
+      "clade_I_motifs": {
+        "E23": "E",
+        "R52": "R",
+        "E58": "E",
+        "H61": "H",
+        "D67": "D",
+        "E102": "E",
+        "V105": "V",
+        "D117": "D",
+        "C125": "C",
+        "D126": "D",
+        "E129": "E",
+        "Q136": "Q"
+      },
+      "clade_II_motifs": {
+        "E23": "Y",
+        "R52": "H",
+        "E58": "E",
+        "H61": "M",
+        "D67": "D",
+        "E102": "E",
+        "V105": "V",
+        "D117": "I",
+        "C125": "R",
+        "D126": "H",
+        "E129": "K",
+        "Q136": "K"
+      }
+    },
+    {
+      "family": "Mucoraceae",
+      "genus": "Mucor",
+      "species": "Mucor circinelloides",
+      "organism": "Mucor circinelloides f. circinelloides (strain 1006PhL)",
+      "taxon_id": 1220926,
+      "n_clade_I": 1,
+      "n_clade_II": 1,
+      "n_ftna_like": 0,
+      "clade_I_accs": [
+        "S2KFA4"
+      ],
+      "clade_I_orfs": [
+        "HMPREF1544_02094"
+      ],
+      "clade_I_refseq": [
+        ""
+      ],
+      "clade_I_lens": [
+        183
+      ],
+      "clade_II_accs": [
+        "S2J7C4"
+      ],
+      "clade_II_orfs": [
+        "HMPREF1544_09065"
+      ],
+      "clade_II_refseq": [
+        ""
+      ],
+      "clade_II_lens": [
+        174
+      ],
+      "pair_identity_pct": 43.7,
+      "clade_I_motifs": {
+        "E23": "E",
+        "R52": "R",
+        "E58": "E",
+        "H61": "H",
+        "D67": "D",
+        "E102": "E",
+        "V105": "V",
+        "D117": "D",
+        "C125": "C",
+        "D126": "D",
+        "E129": "E",
+        "Q136": "Q"
+      },
+      "clade_II_motifs": {
+        "E23": "Y",
+        "R52": "H",
+        "E58": "E",
+        "H61": "M",
+        "D67": "D",
+        "E102": "E",
+        "V105": "V",
+        "D117": "I",
+        "C125": "R",
+        "D126": "H",
+        "E129": "K",
+        "Q136": "K"
+      }
+    },
+    {
+      "family": "Mucoraceae",
+      "genus": "Mucor",
+      "species": "Mucor flavus",
+      "organism": "Mucor flavus",
+      "taxon_id": 439312,
+      "n_clade_I": 1,
+      "n_clade_II": 1,
+      "n_ftna_like": 0,
+      "clade_I_accs": [
+        "A0ABP9YT30"
+      ],
+      "clade_I_orfs": [
+        "MFLAVUS_003445"
+      ],
+      "clade_I_refseq": [
+        ""
+      ],
+      "clade_I_lens": [
+        182
+      ],
+      "clade_II_accs": [
+        "A0ABP9Z6V8"
+      ],
+      "clade_II_orfs": [
+        "MFLAVUS_008370"
+      ],
+      "clade_II_refseq": [
+        ""
+      ],
+      "clade_II_lens": [
+        185
+      ],
+      "pair_identity_pct": 45.6,
+      "clade_I_motifs": {
+        "E23": "E",
+        "R52": "R",
+        "E58": "E",
+        "H61": "H",
+        "D67": "D",
+        "E102": "E",
+        "V105": "V",
+        "D117": "D",
+        "C125": "C",
+        "D126": "D",
+        "E129": "E",
+        "Q136": "Q"
+      },
+      "clade_II_motifs": {
+        "E23": "Y",
+        "R52": "H",
+        "E58": "E",
+        "H61": "L",
+        "D67": "D",
+        "E102": "E",
+        "V105": "V",
+        "D117": "Y",
+        "C125": "R",
+        "D126": "H",
+        "E129": "K",
+        "Q136": "K"
+      }
+    },
+    {
+      "family": "Mucoraceae",
+      "genus": "Mucor",
+      "species": "Mucor lusitanicus",
+      "organism": "Mucor lusitanicus CBS 277.49",
+      "taxon_id": 747725,
+      "n_clade_I": 1,
+      "n_clade_II": 1,
+      "n_ftna_like": 0,
+      "clade_I_accs": [
+        "A0A162QTU5"
+      ],
+      "clade_I_orfs": [
+        "MUCCIDRAFT_155949"
+      ],
+      "clade_I_refseq": [
+        ""
+      ],
+      "clade_I_lens": [
+        183
+      ],
+      "clade_II_accs": [
+        "A0A168KXN4"
+      ],
+      "clade_II_orfs": [
+        "MUCCIDRAFT_171518"
+      ],
+      "clade_II_refseq": [
+        ""
+      ],
+      "clade_II_lens": [
+        154
+      ],
+      "pair_identity_pct": 44.8,
+      "clade_I_motifs": {
+        "E23": "E",
+        "R52": "R",
+        "E58": "E",
+        "H61": "H",
+        "D67": "D",
+        "E102": "E",
+        "V105": "V",
+        "D117": "D",
+        "C125": "C",
+        "D126": "D",
+        "E129": "E",
+        "Q136": "Q"
+      },
+      "clade_II_motifs": {
+        "E23": "Y",
+        "R52": "H",
+        "E58": "E",
+        "H61": "M",
+        "D67": "D",
+        "E102": "E",
+        "V105": "V",
+        "D117": "I",
+        "C125": "R",
+        "D126": "H",
+        "E129": "K",
+        "Q136": "K"
+      }
+    },
+    {
+      "family": "Mucoraceae",
+      "genus": "Mucor",
+      "species": "Mucor plumbeus",
+      "organism": "Mucor plumbeus",
+      "taxon_id": 97098,
+      "n_clade_I": 1,
+      "n_clade_II": 1,
+      "n_ftna_like": 0,
+      "clade_I_accs": [
+        "A0A8H7V1X5"
+      ],
+      "clade_I_orfs": [
+        "INT46_010281"
+      ],
+      "clade_I_refseq": [
+        ""
+      ],
+      "clade_I_lens": [
+        191
+      ],
+      "clade_II_accs": [
+        "A0A8H7QE59"
+      ],
+      "clade_II_orfs": [
+        "INT46_002403"
+      ],
+      "clade_II_refseq": [
+        ""
+      ],
+      "clade_II_lens": [
+        190
+      ],
+      "pair_identity_pct": 43.2,
+      "clade_I_motifs": {
+        "E23": "E",
+        "R52": "R",
+        "E58": "E",
+        "H61": "H",
+        "D67": "D",
+        "E102": "E",
+        "V105": "V",
+        "D117": "D",
+        "C125": "C",
+        "D126": "D",
+        "E129": "E",
+        "Q136": "Q"
+      },
+      "clade_II_motifs": {
+        "E23": "Y",
+        "R52": "H",
+        "E58": "E",
+        "H61": "M",
+        "D67": "D",
+        "E102": "E",
+        "V105": "V",
+        "D117": "I",
+        "C125": "R",
+        "D126": "H",
+        "E129": "K",
+        "Q136": "K"
+      }
+    },
+    {
+      "family": "Mucoraceae",
+      "genus": "Mucor",
+      "species": "Mucor saturninus",
+      "organism": "Mucor saturninus",
+      "taxon_id": 64648,
+      "n_clade_I": 1,
+      "n_clade_II": 1,
+      "n_ftna_like": 0,
+      "clade_I_accs": [
+        "A0A8H7R3D5"
+      ],
+      "clade_I_orfs": [
+        "INT47_008205"
+      ],
+      "clade_I_refseq": [
+        ""
+      ],
+      "clade_I_lens": [
+        182
+      ],
+      "clade_II_accs": [
+        "A0A8H7QZS5"
+      ],
+      "clade_II_orfs": [
+        "INT47_006768"
+      ],
+      "clade_II_refseq": [
+        ""
+      ],
+      "clade_II_lens": [
+        178
+      ],
+      "pair_identity_pct": 43.3,
+      "clade_I_motifs": {
+        "E23": "E",
+        "R52": "R",
+        "E58": "E",
+        "H61": "H",
+        "D67": "D",
+        "E102": "E",
+        "V105": "V",
+        "D117": "D",
+        "C125": "C",
+        "D126": "D",
+        "E129": "E",
+        "Q136": "Q"
+      },
+      "clade_II_motifs": {
+        "E23": "Y",
+        "R52": "H",
+        "E58": "E",
+        "H61": "L",
+        "D67": "D",
+        "E102": "E",
+        "V105": "V",
+        "D117": "L",
+        "C125": "R",
+        "D126": "H",
+        "E129": "K",
+        "Q136": "K"
+      }
+    },
+    {
+      "family": "Mucoraceae",
+      "genus": "Mucor",
+      "species": "Mucor velutinosus",
+      "organism": "Mucor velutinosus",
+      "taxon_id": 708070,
+      "n_clade_I": 1,
+      "n_clade_II": 1,
+      "n_ftna_like": 0,
+      "clade_I_accs": [
+        "A0AAN7DMC7"
+      ],
+      "clade_I_orfs": [
+        "ATC70_010220"
+      ],
+      "clade_I_refseq": [
+        "XP_064686642.1"
+      ],
+      "clade_I_lens": [
+        183
+      ],
+      "clade_II_accs": [
+        "A0AAN7I0V4"
+      ],
+      "clade_II_orfs": [
+        "ATC70_011721"
+      ],
+      "clade_II_refseq": [
+        "XP_064683409.1"
+      ],
+      "clade_II_lens": [
+        178
+      ],
+      "pair_identity_pct": 44.4,
+      "clade_I_motifs": {
+        "E23": "E",
+        "R52": "R",
+        "E58": "E",
+        "H61": "H",
+        "D67": "D",
+        "E102": "E",
+        "V105": "V",
+        "D117": "D",
+        "C125": "C",
+        "D126": "D",
+        "E129": "E",
+        "Q136": "Q"
+      },
+      "clade_II_motifs": {
+        "E23": "Y",
+        "R52": "H",
+        "E58": "E",
+        "H61": "M",
+        "D67": "D",
+        "E102": "E",
+        "V105": "V",
+        "D117": "I",
+        "C125": "R",
+        "D126": "H",
+        "E129": "K",
+        "Q136": "K"
+      }
+    },
+    {
+      "family": "Lichtheimiaceae",
+      "genus": "Phascolomyces",
+      "species": "Phascolomyces articulosus",
+      "organism": "Phascolomyces articulosus",
+      "taxon_id": 60185,
+      "n_clade_I": 1,
+      "n_clade_II": 1,
+      "n_ftna_like": 0,
+      "clade_I_accs": [
+        "A0AAD5K160"
+      ],
+      "clade_I_orfs": [
+        "BDA99DRAFT_508933"
+      ],
+      "clade_I_refseq": [
+        ""
+      ],
+      "clade_I_lens": [
+        179
+      ],
+      "clade_II_accs": [
+        "A0AAD5PJJ7"
+      ],
+      "clade_II_orfs": [
+        "BDA99DRAFT_494258"
+      ],
+      "clade_II_refseq": [
+        ""
+      ],
+      "clade_II_lens": [
+        179
+      ],
+      "pair_identity_pct": 47.5,
+      "clade_I_motifs": {
+        "E23": "E",
+        "R52": "R",
+        "E58": "E",
+        "H61": "H",
+        "D67": "D",
+        "E102": "E",
+        "V105": "V",
+        "D117": "D",
+        "C125": "C",
+        "D126": "D",
+        "E129": "E",
+        "Q136": "Q"
+      },
+      "clade_II_motifs": {
+        "E23": "D",
+        "R52": "L",
+        "E58": "E",
+        "H61": "R",
+        "D67": "D",
+        "E102": "E",
+        "V105": "V",
+        "D117": "L",
+        "C125": "K",
+        "D126": "H",
+        "E129": "K",
+        "Q136": "R"
+      }
+    },
+    {
+      "family": "Rhizopodaceae",
+      "genus": "Rhizopus",
+      "species": "Rhizopus azygosporus",
+      "organism": "Rhizopus azygosporus",
+      "taxon_id": 86630,
+      "n_clade_I": 2,
+      "n_clade_II": 1,
+      "n_ftna_like": 0,
+      "clade_I_accs": [
+        "A0A367JDY7",
+        "A0A367JXK6"
+      ],
+      "clade_I_orfs": [
+        "FER3HCH_3;CU097_010421",
+        "FER3HCH_1;CU097_000106"
+      ],
+      "clade_I_refseq": [
+        "",
+        ""
+      ],
+      "clade_I_lens": [
+        184,
+        133
+      ],
+      "clade_II_accs": [
+        "A0A367K5L2"
+      ],
+      "clade_II_orfs": [
+        "FER3HCH_2;CU097_004553"
+      ],
+      "clade_II_refseq": [
+        ""
+      ],
+      "clade_II_lens": [
+        177
+      ],
+      "pair_identity_pct": 47.5,
+      "clade_I_motifs": {
+        "E23": "E",
+        "R52": "R",
+        "E58": "E",
+        "H61": "H",
+        "D67": "D",
+        "E102": "E",
+        "V105": "V",
+        "D117": "D",
+        "C125": "C",
+        "D126": "D",
+        "E129": "E",
+        "Q136": "Q"
+      },
+      "clade_II_motifs": {
+        "E23": "Y",
+        "R52": "Q",
+        "E58": "E",
+        "H61": "L",
+        "D67": "D",
+        "E102": "E",
+        "V105": "V",
+        "D117": "A",
+        "C125": "L",
+        "D126": "H",
+        "E129": "K",
+        "Q136": "K"
+      }
+    },
+    {
+      "family": "Rhizopodaceae",
+      "genus": "Rhizopus",
+      "species": "Rhizopus microsporus",
+      "organism": "Rhizopus microsporus ATCC 52813",
+      "taxon_id": 1340429,
+      "n_clade_I": 1,
+      "n_clade_II": 1,
+      "n_ftna_like": 0,
+      "clade_I_accs": [
+        "A0A2G4SSQ9"
+      ],
+      "clade_I_orfs": [
+        "RHIMIDRAFT_18998"
+      ],
+      "clade_I_refseq": [
+        "XP_023465511.1"
+      ],
+      "clade_I_lens": [
+        184
+      ],
+      "clade_II_accs": [
+        "A0A2G4T6L1"
+      ],
+      "clade_II_orfs": [
+        "RHIMIDRAFT_266607"
+      ],
+      "clade_II_refseq": [
+        "XP_023470361.1"
+      ],
+      "clade_II_lens": [
+        177
+      ],
+      "pair_identity_pct": 48.0,
+      "clade_I_motifs": {
+        "E23": "E",
+        "R52": "R",
+        "E58": "E",
+        "H61": "H",
+        "D67": "D",
+        "E102": "E",
+        "V105": "V",
+        "D117": "D",
+        "C125": "C",
+        "D126": "D",
+        "E129": "E",
+        "Q136": "Q"
+      },
+      "clade_II_motifs": {
+        "E23": "Y",
+        "R52": "H",
+        "E58": "E",
+        "H61": "L",
+        "D67": "D",
+        "E102": "E",
+        "V105": "V",
+        "D117": "A",
+        "C125": "L",
+        "D126": "H",
+        "E129": "K",
+        "Q136": "K"
+      }
+    },
+    {
+      "family": "Syncephalastraceae",
+      "genus": "Syncephalastrum",
+      "species": "Syncephalastrum racemosum",
+      "organism": "Syncephalastrum racemosum",
+      "taxon_id": 13706,
+      "n_clade_I": 1,
+      "n_clade_II": 1,
+      "n_ftna_like": 0,
+      "clade_I_accs": [
+        "A0A1X2HDK2"
+      ],
+      "clade_I_orfs": [
+        "BCR43DRAFT_492357"
+      ],
+      "clade_I_refseq": [
+        ""
+      ],
+      "clade_I_lens": [
+        182
+      ],
+      "clade_II_accs": [
+        "A0A1X2HJA9"
+      ],
+      "clade_II_orfs": [
+        "BCR43DRAFT_488716"
+      ],
+      "clade_II_refseq": [
+        ""
+      ],
+      "clade_II_lens": [
+        181
+      ],
+      "pair_identity_pct": 51.9,
+      "clade_I_motifs": {
+        "E23": "E",
+        "R52": "R",
+        "E58": "E",
+        "H61": "H",
+        "D67": "D",
+        "E102": "E",
+        "V105": "V",
+        "D117": "D",
+        "C125": "C",
+        "D126": "D",
+        "E129": "E",
+        "Q136": "Q"
+      },
+      "clade_II_motifs": {
+        "E23": "E",
+        "R52": "L",
+        "E58": "E",
+        "H61": "R",
+        "D67": "D",
+        "E102": "E",
+        "V105": "V",
+        "D117": "A",
+        "C125": "E",
+        "D126": "H",
+        "E129": "K",
+        "Q136": "R"
+      }
+    }
+  ]
+}

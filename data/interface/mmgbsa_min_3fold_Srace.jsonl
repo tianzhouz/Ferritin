@@ -1,0 +1,4 @@
+{"tag": "Srace_3fold_I_I_I", "n_atoms": 7944, "dE_int_kcal_reps": [-110.3], "dE_int_mean_kcal": -110.3, "wall_s": 402}
+{"tag": "Srace_3fold_II_II_II", "n_atoms": 8106, "dE_int_kcal_reps": [-142.8], "dE_int_mean_kcal": -142.8, "wall_s": 923}
+{"tag": "Srace_3fold_I_I_II", "n_atoms": 7998, "dE_int_kcal_reps": [-122.6], "dE_int_mean_kcal": -122.6, "wall_s": 2685}
+{"tag": "Srace_3fold_I_II_II", "n_atoms": 8052, "dE_int_kcal_reps": [-133.7], "dE_int_mean_kcal": -133.7, "wall_s": 2862}
