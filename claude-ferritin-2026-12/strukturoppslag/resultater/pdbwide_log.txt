@@ -1,0 +1,82 @@
+ferritin-lignende kjeder i pdb_seqres: 5289; unike sekvenser: 329
+sekvenser med >=120 alignerte posisjoner og >=30 % identitet til FTN-2: 230
+klynger ved 95 % identitet: 52
+  av dem H-lik ferroksidasemotiv (>=6/7 EYEEHEQ): 41
+
+FTN  FTN1 FTN2 | alle klynger | H-like klynger
+  22   V    I   | L:23;M:7;A:4;R:4;V:4;K:2                 | L:15;M:7;R:4;V:4;K:2;A:2
+  23   E    E   | E:44;Y:3;H:1;K:1;A:1;S:1                 | E:41
+  30   Y    Y   | Y:46;A:2;-:2;H:1;R:1                     | Y:41
+  57   E    E   | E:45;A:1;T:1;S:1;G:1;V:1                 | E:41
+  58   E    E   | E:45;K:4;A:1;I:1;S:1                     | E:41
+  60   G    E   | E:32;Q:4;T:3;G:2;C:2;H:2                 | E:28;T:3;Q:3;G:2;C:2;D:1
+  61   H    H   | H:45;G:4;R:2;A:1                         | H:41
+ 103   E    E   | E:47;Q:2;P:1;V:1;K:1                     | E:41
+ 104   R    K   | K:32;R:6;E:5;Q:4;V:3;S:1                 | K:26;R:5;Q:4;E:3;V:2;S:1
+ 105   A    F   | N:12;S:8;F:7;H:6;T:4;L:4                 | N:11;F:6;H:5;S:5;T:4;L:4
+ 106   N    N   | V:32;N:6;L:4;I:4;-:3;T:2                 | V:31;N:5;I:3;T:2
+ 107   N    N   | N:31;T:10;S:3;-:3;R:2;L:2                | N:26;T:10;S:2;R:2;F:1
+ 108   A    E   | Q:30;E:7;K:6;A:3;R:2;-:2                 | Q:25;K:5;E:5;A:3;R:2;D:1
+ 118   E    G   | S:13;T:9;D:9;E:6;L:3;-:3                 | S:9;T:9;D:8;E:6;L:3;M:2
+ 119   Q    N   | D:13;K:8;Q:6;E:6;A:4;S:4                 | D:11;K:8;Q:5;E:5;S:4;T:3
+ 127   N    D   | D:36;N:5;A:3;K:3;V:1;L:1                 | D:29;N:4;A:3;K:3;V:1;F:1
+ 128   Y    F   | F:36;Y:4;W:4;T:2;L:2;S:1                 | F:30;W:4;Y:2;T:2;S:1;N:1
+ 130   Q    E   | E:36;-:7;L:2;T:2;N:2;Q:2                 | E:28;-:6;L:2;N:2;T:1;G:1
+ 135   E    D   | D:12;E:9;N:6;Q:6;S:4;A:4                 | E:9;N:6;D:5;A:4;Q:4;T:4
+ 137   Q    Q   | Q:40;E:4;-:4;S:2;P:1;H:1                 | Q:39;-:2
+ 139   H    K   | E:20;K:18;-:6;D:3;N:2;C:1                | E:19;K:12;-:3;D:3;N:2;C:1
+ 154   A    V   | V:21;M:7;-:6;L:5;I:5;A:3                 | V:16;M:7;I:4;L:3;-:3;A:3
+ 158   L    V   | L:23;M:6;-:6;H:4;Q:3;V:3                 | L:19;M:4;H:4;Q:3;-:3;K:2
+ 162   L    V   | L:24;M:7;-:7;I:6;H:4;V:2                 | L:19;M:7;I:5;H:4;-:3;E:1
+ 166   E    E   | E:16;H:10;K:9;-:7;D:4;S:2                | E:14;H:9;K:5;-:5;D:3;Y:1
+ 167   E    H   | T:11;L:11;-:7;H:6;R:4;S:3                | L:11;T:10;-:5;R:4;S:3;N:3
+
+H-like klynger med N ved FTN 106: 5; eksempler: ['3e6r(Ferritin)', '3vnx(ferritin)', '4zlw(Ferritin)', '7urh(Ferritin)', '7usn(Ferritin)']
+
+H-like klynger med G ved FTN 60: 2; eksempler: ['2jd6(FERRITIN HOMOLOG)', '7usn(Ferritin)']
+
+H-like klynger med A ved FTN 105: 3; eksempler: ['3e6r(Ferritin)', '4zlw(Ferritin)', '7usn(Ferritin)']
+
+H-like klynger med R ved FTN 104: 5; eksempler: ['3oj5(Ferritin family protein)', '3r2h(Bacterioferritin)', '7u5l(Ferritin heavy chain)', '7usn(Ferritin)', '9bxp(Bacterioferritin)']
+
+Konsensus blant H-like klynger (n=41): hvor vanlig er FTN-1- og FTN-2-resten ved hver forskjell?
+posisjoner der FTN-1-resten er sjeldnere: 23; FTN-2-resten sjeldnere: 9; lik: 4
+FTN  FTN1(n) FTN2(n) vanligste  sjeldnest
+  10  D( 4)   S( 5)   E(12)   FTN-1 sjeldnere
+  22  V( 4)   I( 2)   L(15)   FTN-2 sjeldnere
+  35  A( 7)   F( 6)   Y( 9)   FTN-2 sjeldnere
+  36  H( 3)   Y(30)   Y(30)   FTN-1 sjeldnere
+  42  I( 6)   V(23)   V(23)   FTN-1 sjeldnere
+  45  R( 2)   P(10)   K(18)   FTN-1 sjeldnere
+  60  G( 2)   E(28)   E(28)   FTN-1 sjeldnere
+  68  I( 1)   V( 3)   Y(18)   FTN-1 sjeldnere
+  70  A( 1)   N(27)   N(27)   FTN-1 sjeldnere
+  71  V( 1)   L( 2)   K(12)   FTN-1 sjeldnere
+  77  A( 1)   V(13)   V(13)   FTN-1 sjeldnere
+  78  M( 1)   L(38)   L(38)   FTN-1 sjeldnere
+  80  N( 1)   D(21)   D(21)   FTN-1 sjeldnere
+  86  K( 5)   N( 5)   R(10)   lik
+  92  V( 1)   A( 5)   G(16)   FTN-1 sjeldnere
+  94  E(13)   K( 2)   E(13)   FTN-2 sjeldnere
+ 104  R( 5)   K(26)   K(26)   FTN-1 sjeldnere
+ 105  A( 3)   F( 6)   N(11)   FTN-1 sjeldnere
+ 108  A( 3)   E( 5)   Q(25)   FTN-1 sjeldnere
+ 115  G( 2)   S( 6)   K(16)   FTN-1 sjeldnere
+ 116  I( 3)   T( 3)   L(17)   lik
+ 118  E( 6)   G( 1)   S( 9)   FTN-2 sjeldnere
+ 119  Q( 5)   N( 1)   D(11)   FTN-2 sjeldnere
+ 120  R( 1)   H(15)   H(15)   FTN-1 sjeldnere
+ 127  N( 4)   D(29)   D(29)   FTN-1 sjeldnere
+ 128  Y( 2)   F(30)   F(30)   FTN-1 sjeldnere
+ 130  Q( 1)   E(28)   E(28)   FTN-1 sjeldnere
+ 135  E( 9)   D( 5)   E( 9)   FTN-2 sjeldnere
+ 139  H( 1)   K(12)   E(19)   FTN-1 sjeldnere
+ 147  Y( 8)   M( 2)   H(13)   FTN-2 sjeldnere
+ 148  I(15)   V(15)   I(15)   lik
+ 151  I( 3)   L(34)   L(34)   FTN-1 sjeldnere
+ 154  A( 3)   V(16)   V(16)   FTN-1 sjeldnere
+ 158  L(19)   V( 2)   L(19)   FTN-2 sjeldnere
+ 162  L(19)   V( 1)   L(19)   FTN-2 sjeldnere
+ 167  E( 1)   H( 1)   L(11)   lik
+
+FC-motiv FTN-1: EYEEHEQ  FTN-2: EYEEHEQ

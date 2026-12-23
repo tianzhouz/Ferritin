@@ -1,0 +1,2 @@
+blokker: {'distal': 17, 'FC-skall': 5, 'trefold': 7, 'bro': 3, 'firefold': 4} n = 36
+pålitelig HuHF-tilordning: 30  = FTN-2: 10  = FTN-1: 2

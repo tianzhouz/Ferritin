@@ -1,0 +1,15 @@
+== 7URH kjede A: 168 aminosyrer, auth 2..169
+   rester ved utvalgte auth-numre: GLU23 TYR30 GLU57 GLU58 HIS61 GLU103 LYS104 PHE105 ASN106 ASN107 GLU108 GLN137
+   Fe i asymmetrisk enhet: 6
+   Fe A201: nærmeste ligandatomer i kjede A: GLU58:OE2 2.03 Å, GLU23:OE1 2.04 Å, HIS61:ND1 2.20 Å, ASN106:ND2 2.44 Å, GLU58:OE1 3.36 Å
+== 7USN kjede A: 168 aminosyrer, auth 2..169
+   rester ved utvalgte auth-numre: GLU23 TYR30 GLU57 GLU58 HIS61 GLU103 ARG104 ALA105 ASN106 ASN107 ALA108 GLN137
+   Fe i asymmetrisk enhet: 16
+   Fe A207: nærmeste ligandatomer i kjede A: GLU23:OE1 1.86 Å, GLU58:OE2 2.02 Å, HIS61:ND1 2.18 Å, GLU58:OE1 3.23 Å, GLU23:OE2 3.25 Å
+== 8CU8 kjede A: 168 aminosyrer, auth 2..169
+   rester ved utvalgte auth-numre: GLU23 TYR30 GLU57 GLU58 HIS61 GLU103 LYS104 PHE105 ASN106 ASN107 GLU108 GLN137
+   Fe i asymmetrisk enhet: 24
+   Fe A201: nærmeste ligandatomer i kjede A: GLU58:OE1 2.08 Å, GLU23:OE1 2.11 Å, HIS61:ND1 2.44 Å, GLU58:OE2 3.09 Å, ASN106:ND2 3.20 Å
+== 3AJO kjede A: 172 aminosyrer, auth 5..176
+   rester ved utvalgte auth-numre: GLN23 ALA30 HIS57 GLN58 GLU61 ALA103 LEU104 HIS105 LEU106 GLU107 LYS108 TYR137
+   Fe i asymmetrisk enhet: 0

@@ -1,0 +1,27 @@
+== 7URH  Fe i asymmetrisk enhet: 6
+  Fe A201 (occ 0.80, B 16.2):
+     GLU58:OE2    alt -  2.03 Å
+     GLU23:OE1    alt -  2.04 Å
+     HIS61:ND1    alt -  2.20 Å
+     ASN106:CG  alt -  3.47 Å  occ 1.00  B 23.7
+     ASN106:OD1 alt -  3.78 Å  occ 1.00  B 26.9
+     ASN106:ND2 alt -  2.44 Å  occ 1.00  B 24.1
+== 8CU8  Fe i asymmetrisk enhet: 24
+  Fe A201 (occ 0.50, B 55.8):
+     GLU58:OE1    alt -  2.08 Å
+     GLU23:OE1    alt -  2.11 Å
+     HIS61:ND1    alt -  2.44 Å
+     ASN106:CG  alt A  4.44 Å  occ 0.50  B 55.8
+     ASN106:CG  alt B  5.47 Å  occ 0.50  B 55.8
+     ASN106:OD1 alt A  4.89 Å  occ 0.50  B 55.8
+     ASN106:OD1 alt B  6.54 Å  occ 0.50  B 55.8
+     ASN106:ND2 alt A  3.20 Å  occ 0.50  B 55.8
+     ASN106:ND2 alt B  4.45 Å  occ 0.50  B 55.8
+== 7USN  Fe i asymmetrisk enhet: 16
+  Fe A207 (occ 0.50, B 19.1):
+     GLU23:OE1    alt -  1.86 Å
+     GLU58:OE2    alt -  2.02 Å
+     HIS61:ND1    alt -  2.18 Å
+     ASN106:CG  alt -  4.65 Å  occ 1.00  B 29.2
+     ASN106:OD1 alt -  5.55 Å  occ 1.00  B 30.7
+     ASN106:ND2 alt -  3.81 Å  occ 1.00  B 32.9

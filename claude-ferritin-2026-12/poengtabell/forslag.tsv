@@ -1,0 +1,54 @@
+id	spor	tittel	fase	D	M	R	T	V	avh
+B1	B	Fe²⁺-PMF gjennom trefoldskanalen, ett ion (FTN-1, FTN-2, HuHF)	2	6	4	4	3	6	B2a, B3, B6a
+B2a	B	Koblet protonering: PB/MC, PROPKA-dekomponering, ladning-av-skann	0	6	5	6	4	4	–
+B2b	B	Konstant-pH-MD i eksplisitt vann	3	4	3	3	3	4	B2a
+B3	B	Likevekts-MD av kanalene: radiusfordelinger, hydratisering, ensemble-PB	1	6	6	4	5	4	B2a
+B4a	B	Firefold: vannbesetning, dewetting og Glu166-ring (MD)	1	6	5	5	5	3	B2a
+B4b	B	Firefold: protonoverføring (reaktiv MD eller QM/MM)	3	3	2	2	3	2	B4a
+B5	B	Variantblokker, låst prediksjonsliste og retrospektiv kalibrering	0–1	5	5	4	4	5	D1
+B6a	B	DFT-klynger og kraftfelt-benchmark for Fe²⁺	1	6	4	5	4	4	–
+B6b	B	Maskinlærte potensialer for Fe²⁺	3	3	2	2	3	4	B6a
+B7	B	Blandede FTN-1:FTN-2-kanaler (heteropolymerer, beregning)	3	5	5	4	3	3	B3
+B8	B	Re-analyse av D131N-strukturene 9I1C, 9I1E og 9I1D	0	3	6	7	4	4	–
+B9	B	Støygulv for flaskehalsradius i stor skala	0	5	6	6	5	3	–
+B10	B	Elastisk nettverk («poreånding»)	0	6	6	7	2	2	–
+B11	B	To-ion-mekanismen (avansert prøvetaking)	2	5	3	3	3	6	B1
+B12	B	Fe²⁺ i firefoldskanalen (negativ kontroll)	2	6	4	4	4	4	B1
+B14	B	Mucorales M1/M2-heteromerer (triage)	3	5	5	6	3	2	–
+B15	B	Enkel 1D-mekanistisk modell med PMF→rate-bro	0–1	5	5	7	3	3	B2a, B6a
+D1	D	Lås og kvalitetssikre forskjellskartet (36 forskjeller)	0	7	7	7	6	4	–
+D2	D	Taksonomisk oppløst konservering og samvariasjon for posisjon 106 og FC-skallet (inkl. A3)	0–1	5	7	7	5	4	D1
+D3	D	Nematodefylogeni, forfedrerekonstruksjon og seleksjonstest	1	4	5	6	4	4	D1
+E1	E	Avklar paret i M1 (Asp/Asp eller Asp/Glu)	0	4	7	7	7	2	–
+E2	E	Kartlegg M1 og M2 mot kladene I og II	0–1	2	6	6	5	3	–
+E3	E	Bygg og relaksér M1- og M2-24-merer og beregn kanalene	1	5	5	5	4	3	F1, B3
+E4	E	Uttrykk og karakterisering av M1, M2 og M1:M2	2	2	4	3	5	3	–
+F1	F	Flytt arbeidsmappen til et versjonert repo og rett opp avvik	0	5	7	7	7	3	–
+F2	F	Lås motivdefinisjonene og kjør ny uavhengig test	0–1	6	6	6	5	3	D1
+F3	F	Felles forhåndsregistrert «forutsi-så-test»-logg	0	7	7	7	6	3	–
+F4	F	Kinetikkdatabase for kalibrering	1	4	6	4	3	3	C-litteratur
+G1	G	Fysiologisk regimemodell for hastighetsbegrensende trinn	0–1	5	6	7	3	3	–
+G2	G	Stabilitetsforfiltrering av variantpanelet	1	5	5	5	3	2	D1, B5
+G3	G	Knock-in av utvalgte varianter i C. elegans	3	2	3	2	3	4	C2, C3
+A1	A	Tetthet og re-raffinering av Asn106/Fe-regionen og ringsidekjedene (inkl. B13)	0	6	5	6	3	4	–
+A2	A	Statisk re-sjekk: amidorientering med H, H-bondgraf, vann og hulrom bak Fe	0	6	6	7	4	4	–
+A4	A	QM-klynge (DFT) av Fe-setet med Asn106 i to orienteringer	1	6	4	5	4	4	A1, A2
+A5	A	FC-dimer-MD (minimal): apo, mono-Fe(II), di-Fe(II)	1	4	4	5	4	5	A1, A2, A4
+A6	A	Trimer- og delbur-MD med eksplisitt vann og ioner	2	4	4	3	4	5	A5, porter Metall og Stabilitet
+A7	A	Hel 24-mer i eksplisitt vann	2	4	4	3	3	3	A5, A6
+A8	A	Forbedret sampling: PMF for Fe²⁺-innløp og Fe(III)-utgang	2–3	3	3	2	3	6	A2, A5, A6
+A9	A	QM/MM eller ML/MM for FC	3	3	2	2	3	5	A4, A5
+A10	A	FEP/TI av N106X og andreskall-bytter	2	4	3	4	3	5	A4, A5
+C0	C	Baseline-QC: er ti ganger reproduserbart? (port)	1	4	6	4	6	4	–
+C1	C	Lastserie 12–192 Fe²⁺ per skall	1	4	6	4	5	5	C0
+C2	C	Variantpanel i blokker (stoppstrøm)	2	3	5	2	6	7	C0, B5
+C3	C	Asn106-serie, andreskall-bytter og utgangsrute-kontroller (inkl. A11)	1–2	3	5	3	5	7	C0, A5, A10
+C4	C	Heteropolymer-titrering (hybridskall)	2	3	3	3	5	6	C0
+C5	C	Direkte innpassasjemål for Fe²⁺	3	2	2	2	3	6	C0
+C6	C	Protonfrigjøring og D₂O-isotopeffekt	2	4	4	3	4	5	C2
+C7	C	Fe²⁺-binding og -oksidasjon i FC (anaerob ITC)	1–2	4	3	4	4	5	C0
+C8	C	Kanalbindende metaller som sonder (Zn²⁺, Tb³⁺)	1	4	5	3	3	3	C0
+C9	C	Struktur med Fe-belastning, eventuelt tidsoppløst (inkl. A12)	3	2	3	2	5	5	–
+C10	C	HDX-MS av FTN-1 og FTN-2	2	4	4	3	4	4	C0
+C11	C	Revers retning: Fe-frigjøring	2	3	5	4	3	3	C0
+C12	C	Chaperone-levering (PCBP-lignende)	3	2	2	3	2	3	–
